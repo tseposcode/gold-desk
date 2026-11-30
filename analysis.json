@@ -1,77 +1,82 @@
 {
-  "updated": "2026-11-30T13:45:00Z",
-  "asof": "2026-11-30T10:07:00Z",
-  "price": 3650,
+  "updated": "2026-11-30T17:36:00Z",
+  "asof": "2026-11-30T15:38:00Z",
+  "price": 3637,
   "bias": {
-    "direction": "neutral",
-    "label": "Stuck at 3,644-3,655 support; neutral above 3,632, weak below it, needs 3,697 for buyers"
+    "direction": "down",
+    "label": "Leaning down under 3,644; 3,623-3,632 is the line, buyers need 3,664+"
   },
-  "event": "Tue 1 Dec: US ISM manufacturing and JOLTS (17:00 SAST, time UNVERIFIED). Wed 2 Dec: ADP jobs. Thu 3 Dec: ISM services. Fri 4 Dec: US jobs report, 15:30 SAST. Fed decision 8-9 Dec, with a hike nearly fully priced.",
+  "event": "Tue 1 Dec: US ISM manufacturing and JOLTS (17:00 SAST, time UNVERIFIED). Then ADP (Wed), ISM services (Thu) and the US jobs report Fri 4 Dec at 15:30 SAST. Fed decision 8-9 Dec, with a 25 bp hike almost fully priced.",
   "bullets": [
     {
-      "title": "Gains given back",
-      "text": "Gold hit about 3,674 early Monday (Reuters, 05:24 SAST) but slipped to about 3,644-3,654 by late morning (MarketScreener, Trading Economics); no newer quote was found, so the live price is UNVERIFIED."
+      "title": "Support gave way",
+      "text": "Gold lost the 3,644-3,655 area this afternoon and was about 3,637 at 17:38 SAST (FXEmpire 3,636.73, Trading Economics 3,636.61)."
     },
     {
-      "title": "Sitting on support",
-      "text": "Price is resting on the 3,644-3,655 area, which is Friday's close and FXEmpire's first support at 3,652."
+      "title": "Day's drop unclear",
+      "text": "FXEmpire shows the day down about 1.55% while Trading Economics shows only 0.20%, so the size of today's fall is UNVERIFIED."
     },
     {
-      "title": "Dollar near high",
-      "text": "The dollar index is about 104.1-104.3, near a 20-month high, and the US 10-year yield is about 4.94%, which keeps pressure on gold."
+      "title": "Dollar and yields up",
+      "text": "The dollar index is about 104.0-104.5, near a 20-month high, and the US 10-year yield is about 4.93-4.97%, both weighing on gold."
     },
     {
       "title": "Fed hike priced",
-      "text": "Markets nearly fully expect a Fed hike on 8-9 Dec, and Trading Economics shows about a 68% chance of a 50 bp hike in January."
+      "text": "Markets see a December Fed hike as almost certain (about 99% on CME FedWatch via RoboForex) and about 68% odds of a 50 bp hike in January (Trading Economics)."
     },
     {
-      "title": "Third monthly loss",
-      "text": "Gold is down about 5.4% in November (Reuters), its third monthly fall in a row, so the bigger trend is still down."
+      "title": "Downtrend intact",
+      "text": "Gold is down about 7.9% this month and 16% this year (Trading Economics, FXEmpire), so rallies are still counter-trend."
     },
     {
-      "title": "China still buying",
-      "text": "China's central bank bought 26 tonnes in October, its biggest buy since Oct 2023 (World Gold Council via FXEmpire), which helps on deep dips."
+      "title": "Key test below",
+      "text": "RoboForex says a break of 3,623 opens 3,571, so 3,623-3,632 is the area to watch tonight and tomorrow."
     },
     {
       "title": "Jobs week ahead",
-      "text": "ISM and JOLTS on Tuesday and the jobs report on Friday at 15:30 SAST (forecast 90k) can move gold sharply."
+      "text": "ISM and JOLTS on Tuesday and the jobs report on Friday at 15:30 SAST can move gold sharply either way."
     }
   ],
   "levels": [
     {
-      "price": "3,742-3,784",
+      "price": "3,727-3,784",
       "type": "resistance",
-      "note": "FinanceFeeds bull level 3,742 and FXEmpire target 3,784 if 3,697 breaks"
+      "note": "RoboForex 3,727.60 and 3,780 targets, FXEmpire 3,784 if 3,697 breaks"
     },
     {
-      "price": "3,690-3,706",
+      "price": "3,689-3,706",
       "type": "resistance",
-      "note": "FXEmpire 50% Fibonacci 3,697, test level 3,689.87 and R1 3,705.91"
+      "note": "RoboForex breakout level 3,689, FXEmpire 3,689.87 test and 3,697 Fibonacci"
     },
     {
       "price": "3,664-3,675",
       "type": "resistance",
-      "note": "Monday's early high near 3,674 (Reuters) and this morning's broken support"
+      "note": "Monday's early high near 3,674 (Reuters, from this morning's run)"
     },
     {
-      "price": "~3,650",
+      "price": "3,644-3,655",
+      "type": "resistance",
+      "note": "This morning's support and Friday's close area, now broken; first place sellers may show up"
+    },
+    {
+      "price": "~3,637",
       "type": "now",
-      "note": "About 3,644-3,654 late morning (MarketScreener 12:07 SAST, Trading Economics); live price UNVERIFIED"
+      "note": "FXEmpire 3,636.73 at 17:38 SAST; Trading Economics 3,636.61"
     },
     {
-      "price": "3,632-3,644",
+      "price": "3,623-3,632",
       "type": "support",
-      "note": "Friday close area 3,644 and FXEmpire daily pivot 3,631.80"
+      "note": "RoboForex 3,623.20 invalidation level and FXEmpire daily pivot 3,631.80"
     },
     {
       "price": "3,595-3,606",
       "type": "support",
-      "note": "FXEmpire 2-hour pivot 3,595, round 3,600 (ICICI Direct support) and StoneX breakout level 3,606"
+      "note": "FXEmpire 2-hour pivot 3,595, round 3,600 and StoneX breakout level 3,606 (from this morning's run)"
     },
     {
       "price": "3,558-3,578",
       "type": "support",
-      "note": "FinanceFeeds bear level 3,567, FXEmpire S1 3,578.21 and Friday's low 3,557.80"
+      "note": "RoboForex 3,570.70 target, FXEmpire S1 3,578.21 and Friday's low 3,557.80"
     },
     {
       "price": "3,500-3,527",
@@ -81,107 +86,64 @@
     {
       "price": "3,426-3,446",
       "type": "support",
-      "note": "Last week's low, 3,445.89 (Reuters) to 3,426 (FXEmpire 52-week low)"
+      "note": "Recent low: RoboForex 3,426.41, FXEmpire 52-week low 3,426.80, Reuters 3,445.89"
     }
   ],
   "buy": {
-    "title": "Buy plan: dip to 3,632-3,644 holds (counter-trend)",
-    "entry": 3638,
-    "stop": 3622,
-    "target": 3672,
+    "title": "Buy plan: 3,623-3,632 holds (counter-trend)",
+    "entry": 3628,
+    "stop": 3614,
+    "target": 3656,
     "keys": [
-      {
-        "label": "Buy zone",
-        "value": "3,632-3,644, only after a clear hold"
-      },
-      {
-        "label": "Stop",
-        "value": "Below 3,622"
-      },
-      {
-        "label": "Targets",
-        "value": "3,655, then 3,672 (3,697 if it breaks)"
-      },
-      {
-        "label": "Cancelled if",
-        "value": "1H candle closes below 3,626"
-      }
+      { "label": "Buy zone", "value": "3,623-3,632, only after a clear hold" },
+      { "label": "Stop", "value": "Below 3,614" },
+      { "label": "Targets", "value": "3,644, then 3,656 (3,664-3,675 if it breaks)" },
+      { "label": "Cancelled if", "value": "1H candle closes below 3,618" }
     ],
     "look": [
-      "This is against the monthly downtrend, so use half size or skip it.",
-      "A slow dip into 3,632-3,644 with lower wicks, not a fast drop through it.",
-      "A higher low on the 15M chart and a close back above 3,650.",
-      "The dollar index slipping under 104 and yields easing.",
-      "Take some profit at 3,655 and move the stop to entry only after that."
+      "This is against the monthly downtrend and a rising dollar, so use half size or skip it.",
+      "A slow dip into 3,623-3,632 with lower wicks, not a fast drop through it.",
+      "A higher low on the 15M chart and a close back above 3,640.",
+      "The dollar index slipping back under 104.3 and yields easing.",
+      "Take some profit at 3,644 and move the stop to entry only after that."
     ],
     "watch": [
-      "Buying in the middle at 3,650. Wait for 3,632-3,644 to be tested and hold.",
-      "A 1H close under 3,626 means 3,595-3,606 is next. Step aside.",
-      "The US open at 15:30 SAST and Tuesday's ISM and JOLTS can push gold lower fast; be flat or small before them.",
+      "Buying at 3,637 in the middle. Wait for 3,623-3,632 to be tested and hold.",
+      "A 1H close under 3,618 means 3,595-3,606 is next. Step aside.",
+      "Tuesday's ISM and JOLTS at about 17:00 SAST can push gold fast; be flat or small before them.",
       "Moving your stop lower when price gets close. That turns a small loss into a big one."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,664-3,675 (with the main trend)",
-    "entry": 3668,
-    "stop": 3682,
-    "target": 3638,
+    "title": "Sell plan: rejection at 3,644-3,655 (with the main trend)",
+    "entry": 3648,
+    "stop": 3662,
+    "target": 3606,
     "keys": [
-      {
-        "label": "Sell zone",
-        "value": "Rejection at 3,664-3,675"
-      },
-      {
-        "label": "Stop",
-        "value": "Above 3,682"
-      },
-      {
-        "label": "Targets",
-        "value": "3,644, then 3,632 (3,606 if it breaks)"
-      },
-      {
-        "label": "Cancelled if",
-        "value": "1H candle closes above 3,680"
-      }
+      { "label": "Sell zone", "value": "Rejection at 3,644-3,655" },
+      { "label": "Stop", "value": "Above 3,662" },
+      { "label": "Targets", "value": "3,628, then 3,606 (3,571 if it breaks)" },
+      { "label": "Cancelled if", "value": "1H candle closes above 3,660" }
     ],
     "look": [
-      "Price bounces back into 3,664-3,675 and stalls under this morning's high.",
-      "A clear 15M rejection wick or a bearish close back under 3,658.",
-      "A 1H lower high under 3,690 with momentum fading.",
-      "The dollar index holding above 104 or yields rising.",
-      "Take some profit at 3,644 and move the stop to entry only after that."
+      "Price bounces back into 3,644-3,655 (old support) and stalls there.",
+      "A clear 15M rejection wick or a bearish close back under 3,642.",
+      "A 1H lower high under 3,664 with momentum fading.",
+      "The dollar index holding above 104.3 or yields rising.",
+      "Take some profit at 3,628 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling straight into 3,632-3,644 support. No rejection signal at 3,664-3,675, no trade.",
-      "A 1H close above 3,680 means buyers are back and 3,690-3,706 is next. Do not fight it.",
-      "Fed or tariff headlines can spike price through your stop; keep size small around the US open at 15:30 SAST.",
+      "Selling now into 3,623-3,632 support. No rejection at 3,644-3,655, no trade.",
+      "A 1H close above 3,660 means buyers are back and 3,664-3,675 is next. Do not fight it.",
+      "US data and Fed headlines can spike price through your stop; keep size small around Tuesday's 17:00 SAST data.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
-    {
-      "name": "FXEmpire: China keeps buying, can gold clear 3,697? (30 Nov)",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389"
-    },
-    {
-      "name": "FinanceFeeds: gold price today 3,674, third monthly loss (30 Nov)",
-      "url": "https://financefeeds.com/gold-price-today-3674-monday-third-monthly-loss-payrolls-4-december-bull-3742-bear-3567/"
-    },
-    {
-      "name": "Wisevoter: gold rises slightly as dollar holds near peak (30 Nov)",
-      "url": "https://wisevoter.com/world/2026/11/30/gold-rises-slightly-dollar-near-peak"
-    },
-    {
-      "name": "MarketScreener: gold quote (30 Nov)",
-      "url": "https://www.marketscreener.com/quote/commodity/GOLD-4947/"
-    },
-    {
-      "name": "Trading Economics: gold, dollar index, yields and Fed pricing (30 Nov)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
-      "name": "FXEmpire: gold price page (28 Nov close)",
-      "url": "https://www.fxempire.com/commodities/gold"
-    }
+    { "name": "FXEmpire: gold price page (30 Nov, 15:38 UTC quote)", "url": "https://www.fxempire.com/commodities/gold" },
+    { "name": "Trading Economics: gold, dollar index, yields and Fed pricing (30 Nov)", "url": "https://tradingeconomics.com/commodity/gold" },
+    { "name": "RoboForex: XAUUSD forecast for 30 Nov 2026", "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-11-30/" },
+    { "name": "FXEmpire: China keeps buying, can gold clear 3,697? (30 Nov)", "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389" },
+    { "name": "FinanceFeeds: gold price today, third monthly loss (30 Nov)", "url": "https://financefeeds.com/gold-price-today-3674-monday-third-monthly-loss-payrolls-4-december-bull-3742-bear-3567/" }
   ]
 }
