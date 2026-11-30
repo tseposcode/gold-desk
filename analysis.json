@@ -1,40 +1,40 @@
 {
-  "updated": "2026-11-30T01:36:22Z",
-  "asof": "2026-11-30T01:28:00Z",
-  "price": 3689,
+  "updated": "2026-11-30T05:37:00Z",
+  "asof": "2026-11-30T05:30:00Z",
+  "price": 3674,
   "bias": {
     "direction": "neutral",
-    "label": "Testing 3,690-3,706 at the open; neutral until it breaks or rejects"
+    "label": "Faded from 3,690-3,700 to about 3,674; neutral between 3,664 and 3,706"
   },
   "event": "Tue 1 Dec: US ISM manufacturing and JOLTS, 17:00 SAST. Wed 2 Dec: ADP jobs, 15:15 SAST. Thu 3 Dec: ISM services, 17:00 SAST. Fri 4 Dec: US jobs report, 15:30 SAST (forecast about 90,000 jobs, unemployment 4.1%). Fed decision Wed 9 Dec, with a 25 bp hike close to fully priced.",
   "bullets": [
     {
-      "title": "Strong Monday open",
-      "text": "Spot gold is up about 1.2% near 3,687-3,689 early on Monday (Trading Economics), and FXStreet says it is near 3,700 on renewed buying; the exact time of these quotes is UNVERIFIED."
+      "title": "Open fades a bit",
+      "text": "Spot gold is about 3,674-3,675, up about 0.8% on the day (Trading Economics), after testing near 3,689-3,700 at the open; the quote time is UNVERIFIED (about 07:30 SAST)."
     },
     {
       "title": "Friday finished higher",
-      "text": "Gold closed Friday higher and up about 3% for the week, but well off its 3,685 session high; a Friday close near 3,652 is shown only on an FXEmpire price widget, so it is UNVERIFIED."
+      "text": "Trading Economics shows the previous close at 3,644.05, and gold rose about 3% last week, its first weekly gain in three weeks."
     },
     {
-      "title": "Key ceiling now",
-      "text": "Price is right at the 3,685-3,690 tops from Friday and 23 Nov, with FXEmpire resistance at 3,705.91 just above."
+      "title": "Ceiling held so far",
+      "text": "The 3,690-3,706 zone (Friday and 23 Nov tops, round 3,700, FXEmpire R1 3,705.91) capped the Monday open."
     },
     {
       "title": "Dollar and yields firm",
-      "text": "The dollar index is about 104.2, near its 104.53 high, and the US 10-year yield is about 4.95%, which usually caps gold rallies."
+      "text": "The dollar index is about 104.1 and the US 10-year yield about 4.95%, which usually caps gold rallies."
     },
     {
       "title": "Fed hike priced",
-      "text": "Markets still price a near-certain 25 bp Fed hike in December, with another in January possible."
+      "text": "A 25 bp Fed hike in December is fully priced, with about a 68% chance of a 50 bp hike in January (Trading Economics)."
     },
     {
       "title": "Daily trend down",
-      "text": "Gold is still far below its 50-day average near 4,018 (FXEmpire), so this bounce is against the bigger downtrend."
+      "text": "Gold is still far below its 50-day average near 4,018 (FXEmpire), so bounces are against the bigger downtrend."
     },
     {
-      "title": "Tariff headlines",
-      "text": "Talk of new 20% US tariffs on Chinese imports adds risk and can move gold either way."
+      "title": "Big US data week",
+      "text": "ISM and JOLTS on Tuesday and the jobs report on Friday can move gold sharply."
     }
   ],
   "levels": [
@@ -51,22 +51,22 @@
     {
       "price": "3,690-3,706",
       "type": "resistance",
-      "note": "23 Nov top 3,689.87, round number 3,700, FXEmpire R1 3,705.91 and Fibonacci 3,706"
+      "note": "Monday open top near 3,689-3,700, 23 Nov top 3,689.87, FXEmpire R1 3,705.91 and Fibonacci 3,706"
     },
     {
-      "price": "~3,689",
+      "price": "~3,674",
       "type": "now",
-      "note": "Spot 3,686.58-3,688.90 on Monday morning (Trading Economics); time UNVERIFIED"
+      "note": "Spot 3,674.05-3,675.46, up about 0.8% (Trading Economics); time UNVERIFIED"
     },
     {
       "price": "3,664-3,671",
       "type": "support",
-      "note": "Friday's 3,670 print and short averages near 3,668, now below price"
+      "note": "Short averages near 3,668 and Friday's 3,670 print, just under price"
     },
     {
       "price": "3,632-3,652",
       "type": "support",
-      "note": "Friday close near 3,652 (UNVERIFIED) and FXEmpire pivot 3,631.80"
+      "note": "Previous close 3,644.05 (Trading Economics) and FXEmpire pivot 3,631.80"
     },
     {
       "price": "3,600-3,606",
@@ -115,12 +115,12 @@
     "look": [
       "This is against the daily downtrend, so use half size or skip it.",
       "A slow pullback into 3,664-3,671 with lower wicks, not a fast drop through it.",
-      "A higher low on the 15M chart and a close back above 3,678.",
+      "A higher low on the 15M chart and a close back above 3,680.",
       "The dollar index slipping under 104 and the 10-year yield easing.",
       "Take some profit at 3,690 and move the stop to entry only after that."
     ],
     "watch": [
-      "Chasing the open right under 3,690-3,706 resistance. Wait for the pullback.",
+      "Buying in the middle at 3,674. Wait for 3,664-3,671 to be tested and hold.",
       "A 1H close under 3,655 means 3,632-3,652 is next. Step aside.",
       "Strong ISM or JOLTS on Tuesday at 17:00 SAST can push gold lower fast; be flat or small before it.",
       "Moving your stop lower when price gets close. That turns a small loss into a big one."
@@ -150,7 +150,7 @@
       }
     ],
     "look": [
-      "Price pushes into 3,690-3,706 and stalls, like Friday's fade from 3,685.",
+      "Price comes back into 3,690-3,706 and stalls again, like this morning.",
       "A clear 15M rejection wick or a bearish close back under 3,685.",
       "A 1H lower high under 3,706 with momentum fading.",
       "The dollar index holding above 104 or yields rising.",
@@ -165,12 +165,12 @@
   },
   "sources": [
     {
-      "name": "FXStreet: gold rises to near $3,700 on renewed buying interest (30 Nov)",
-      "url": "https://www.fxstreet.com/news/gold-rises-to-near-3-700-on-renewed-buying-interest-202611300128"
-    },
-    {
       "name": "Trading Economics: gold price, dollar index and US 10-year (30 Nov)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "name": "FXStreet: gold rises to near $3,700 on renewed buying interest (30 Nov)",
+      "url": "https://www.fxstreet.com/news/gold-rises-to-near-3-700-on-renewed-buying-interest-202611300128"
     },
     {
       "name": "FXEmpire: gold rebound faces 3,689.87 test as dollar holds firm (29 Nov)",
@@ -179,10 +179,6 @@
     {
       "name": "RoboForex: gold weekly forecast, 30 Nov to 4 Dec (27 Nov)",
       "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-11-27/"
-    },
-    {
-      "name": "Rallies: gold pares gains as Fed-hike risks linger (27 Nov)",
-      "url": "https://rallies.ai/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks-c5ae88b10eebf1ce"
     },
     {
       "name": "Kitco (Reuters): gold eyes first weekly rise in three weeks (27 Nov)",
