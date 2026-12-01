@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-01T09:36:12Z",
-  "asof": "2026-12-01T09:11:00Z",
-  "price": 3652.6,
+  "updated": "2026-12-01T13:40:00Z",
+  "asof": "2026-12-01T13:15:00Z",
+  "price": 3663.3,
   "bias": {
     "direction": "neutral",
-    "label": "Bouncing inside a downtrend; 3,679-3,694 is the sellers' line, 3,623 the buyers'"
+    "label": "Bounce pressing into 3,677-3,694 inside a downtrend; 3,640 is the buyers' line"
   },
-  "event": "Today, Tue 1 Dec: US ISM manufacturing and JOLTS at 17:00 SAST (Mitrade). ADP on Wed (time UNVERIFIED). US jobs report Fri 4 Dec at 15:30 SAST (FXEmpire). Fed decision 8-9 Dec, with a 25 bp hike about 95-96% priced.",
+  "event": "Today, Tue 1 Dec: US ISM manufacturing and JOLTS at 17:00 SAST (Mitrade). ADP on Wed (time UNVERIFIED). US jobs report Fri 4 Dec at 15:30 SAST (FXEmpire). Fed decision 8-9 Dec, with a 25 bp hike about 95% priced (Trading Economics).",
   "bullets": [
     {
-      "title": "Morning rebound",
-      "text": "Gold climbed from the overnight low of 3,587.20 to a high of 3,657.10 and traded at 3,652.60 at 11:11 SAST, up about 0.74% (Kitco)."
+      "title": "Rally extends",
+      "text": "Gold rose from the overnight low of 3,587.20 to a high of 3,677.20 and traded at 3,663.30 at 15:15 SAST, up about 1.03% on the day (Kitco)."
     },
     {
-      "title": "Below Monday's high",
-      "text": "Monday's spike to 3,703.70 failed and closed near 3,625.80 (Mitrade), so 3,679-3,704 is still a wall for buyers."
+      "title": "Wall just above",
+      "text": "Today's 3,677 high sits just under the 3,679-3,694 sellers' zone and Monday's failed 3,703.70 spike (Mitrade), so buyers still have a wall to clear."
     },
     {
-      "title": "Dollar eases slightly",
-      "text": "The dollar index slipped about 0.19% to 104.19 (Trading Economics) but is still near its yearly high after its best month since July 2025."
+      "title": "Dollar a bit softer",
+      "text": "The dollar index is about 104.26, down 0.12% (Trading Economics), which gives gold some room but stays near its yearly high."
     },
     {
-      "title": "Fed hike priced",
-      "text": "The 10-year yield is near 4.98% and markets price a 25 bp Fed hike on 8-9 Dec at about 95-96%, which caps gold."
+      "title": "Yields near 5%",
+      "text": "The US 10-year yield is about 5.01% and a 25 bp Fed hike next week is about 95% priced (Trading Economics), which caps gold rallies."
     },
     {
-      "title": "Mixed big picture",
-      "text": "Standard Chartered cut gold to Neutral and sees support near 3,300, while the WGC says gold ETF outflows narrowed last week (FXEmpire, Mitrade)."
+      "title": "Still a downtrend",
+      "text": "Gold is down about 7% over the past month (Trading Economics), so today's bounce is still against the bigger trend."
     },
     {
       "title": "Data at 17:00",
-      "text": "ISM and JOLTS at 17:00 SAST today and the jobs report on Friday can move gold sharply either way."
+      "text": "ISM and JOLTS at 17:00 SAST today and Friday's jobs report can swing gold sharply either way."
     }
   ],
   "levels": [
@@ -42,17 +42,22 @@
     {
       "price": "3,679-3,704",
       "type": "resistance",
-      "note": "Mitrade R1 3,679-3,694, FXEmpire 3,690, pivot R1 3,680 and Monday's high 3,703.70"
+      "note": "Mitrade R1 3,679-3,694, FXEmpire 3,690 and Monday's high 3,703.70"
     },
     {
-      "price": "3,657-3,664",
+      "price": "3,677",
       "type": "resistance",
-      "note": "Today's high 3,657.10 (Kitco) and RoboForex 3,663.80 (earlier run)"
+      "note": "Today's high 3,677.20 (Kitco)"
     },
     {
-      "price": "~3,653",
+      "price": "~3,663",
       "type": "now",
-      "note": "Kitco bid 3,652.60 at 11:11 SAST; Trading Economics about 3,655"
+      "note": "Kitco bid 3,663.30 at 15:15 SAST; Trading Economics about 3,665"
+    },
+    {
+      "price": "3,657",
+      "type": "support",
+      "note": "This morning's high 3,657.10 (Kitco, earlier run), now first support"
     },
     {
       "price": "3,640-3,644",
@@ -62,7 +67,7 @@
     {
       "price": "3,623-3,627",
       "type": "support",
-      "note": "Monday's close near 3,625.80 (Mitrade) and prior close 3,627 (Trading Economics)"
+      "note": "Monday's close 3,625.80 (Kitco, Mitrade) and prior close 3,627 (Trading Economics)"
     },
     {
       "price": "3,600",
@@ -78,22 +83,17 @@
       "price": "3,500-3,550",
       "type": "support",
       "note": "FXEmpire support 3,550 and Mitrade support #2 3,500-3,520"
-    },
-    {
-      "price": "3,427-3,460",
-      "type": "support",
-      "note": "Mitrade support #3 3,440-3,460 and FXEmpire 3,427"
     }
   ],
   "buy": {
-    "title": "Buy plan: 3,640-3,644 holds on a pullback (counter-trend)",
-    "entry": 3643,
+    "title": "Buy plan: 3,640-3,657 holds on a pullback (counter-trend)",
+    "entry": 3645,
     "stop": 3629,
-    "target": 3678,
+    "target": 3677,
     "keys": [
       {
         "label": "Buy zone",
-        "value": "3,640-3,644, only after a clear hold"
+        "value": "3,640-3,657, only after a clear hold"
       },
       {
         "label": "Stop",
@@ -101,7 +101,7 @@
       },
       {
         "label": "Targets",
-        "value": "3,657-3,664, then 3,678"
+        "value": "3,663, then 3,677"
       },
       {
         "label": "Cancelled if",
@@ -110,23 +110,23 @@
     ],
     "look": [
       "This is against the monthly downtrend and a strong dollar, so use half size or skip it.",
-      "A slow pullback into 3,640-3,644 with lower wicks, not a fast drop through it.",
-      "A higher low on the 15M chart and a close back above 3,650.",
-      "The dollar index staying under 104.3 and yields slipping from 4.98%.",
-      "Take some profit at 3,660 and move the stop to entry only after that."
+      "A calm pullback into 3,640-3,657 with lower wicks, not a fast drop through it.",
+      "A higher low on the 15M chart and a close back above 3,655.",
+      "The dollar index staying under 104.3 and the 10-year yield slipping under 5%.",
+      "Take some profit at 3,663 and move the stop to entry only after that."
     ],
     "watch": [
-      "Chasing at 3,653 just under today's 3,657 high. Wait for the pullback.",
+      "Chasing at 3,663 just under today's 3,677 high. Wait for the pullback.",
       "A 1H close under 3,632 means 3,623 and then 3,600 are next. Step aside.",
-      "ISM and JOLTS at 17:00 SAST today can push gold fast; be flat or small before them.",
+      "ISM and JOLTS at 17:00 SAST can push gold fast; be flat or small before them.",
       "Moving your stop lower when price gets close. That turns a small loss into a big one."
     ]
   },
   "sell": {
     "title": "Sell plan: rejection at 3,679-3,694 (with the main downtrend)",
-    "entry": 3684,
+    "entry": 3686,
     "stop": 3708,
-    "target": 3627,
+    "target": 3640,
     "keys": [
       {
         "label": "Sell zone",
@@ -138,7 +138,7 @@
       },
       {
         "label": "Targets",
-        "value": "3,644, then 3,627 (3,600 if it breaks)"
+        "value": "3,657, then 3,640 (3,625 if it breaks)"
       },
       {
         "label": "Cancelled if",
@@ -146,22 +146,22 @@
       }
     ],
     "look": [
-      "Price climbs into 3,679-3,694 and stalls under Monday's failed rally high.",
+      "Price pushes through today's 3,677 high into 3,679-3,694 and stalls.",
       "A clear 15M rejection wick or a bearish close back under 3,675.",
       "A 1H lower high under 3,704 with momentum fading.",
-      "The dollar index turning back above 104.3 or yields rising.",
-      "Take some profit at 3,644 and move the stop to entry only after that."
+      "The dollar index turning back above 104.3 or yields pushing above 5%.",
+      "Take some profit at 3,657 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling now at 3,653 in the middle of the range. No rejection at resistance, no trade.",
+      "Selling now at 3,663 with no rejection at resistance. No rejection, no trade.",
       "A 1H close above 3,704 means buyers are back and 3,760 is next. Do not fight it.",
-      "US data and Fed headlines can spike price through your stop; keep size small around today's 17:00 SAST data.",
+      "The 17:00 SAST data can spike price through your stop; keep size small around it.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "Kitco: gold price and day range (1 Dec, 04:11 NY time)",
+      "name": "Kitco: gold price and day range (1 Dec, 08:15 NY time)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
@@ -175,10 +175,6 @@
     {
       "name": "FXEmpire: WGC calls dollar stretched, can gold clear 3,690? (1 Dec)",
       "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729"
-    },
-    {
-      "name": "Matrix News (ANSA): spot gold rises 0.33% to 3,638.63 (1 Dec)",
-      "url": "https://web.matrixnews.in/news/r2435x3unzr5e/spot-gold-rises-0-33-percent-to-3-638-63-an-ounce"
     }
   ]
 }
