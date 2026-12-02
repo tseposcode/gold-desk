@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-02T13:45:00Z",
-  "asof": "2026-12-02T11:28:00Z",
-  "price": 3633,
+  "updated": "2026-12-02T17:36:00Z",
+  "asof": "2026-12-02T15:53:00Z",
+  "price": 3652,
   "bias": {
-    "direction": "down",
-    "label": "Bouncing, but leaning down under 3,652-3,660; below 3,583 the drop resumes"
+    "direction": "neutral",
+    "label": "Bounce testing 3,660-3,684 after a soft ADP; main trend still down, below 3,634 the bounce fades"
   },
-  "event": "Thu 3 Dec: US jobless claims 15:30 SAST and ISM services 17:00 SAST. Fri 4 Dec: US jobs report 15:30 SAST (about +90k expected). Fed decision Wed 9 Dec at 21:00 SAST, with a 25 bp hike about 85-91% priced.",
+  "event": "Thu 3 Dec: US jobless claims 15:30 SAST and ISM services 17:00 SAST. Fri 4 Dec: US jobs report 15:30 SAST (about +90k expected, 4.1% unemployment). Fed decision Wed 9 Dec at 21:00 SAST, with a 25 bp hike about 89% priced.",
   "bullets": [
     {
-      "title": "Morning bounce",
-      "text": "Gold fell to about 3,569-3,571 in Asia, then climbed back to about 3,633 by 13:28 SAST, up about 0.7% on the day (Admirals)."
+      "title": "ADP missed",
+      "text": "US private jobs rose 76,000 in November against 80,000 expected, and October was cut to 67,000 from 86,000 (Kitco, Global Eye 24)."
     },
     {
-      "title": "ADP just out",
-      "text": "US private jobs rose 76,000 in November, close to forecasts (CNBC); gold's reaction after 15:15 SAST is UNVERIFIED."
+      "title": "Gold jumped",
+      "text": "Gold rose after the release to about 3,645-3,676 in reports, with ad-hoc-news showing 3,652 (+1.3%) at about 17:53 SAST; the exact live price is UNVERIFIED."
     },
     {
-      "title": "Dollar and yields high",
-      "text": "The dollar index is about 104.75, near a 21-month high, and the US 10-year yield is about 5.06%, which still weighs on gold."
+      "title": "Dollar eased briefly",
+      "text": "The dollar and Treasury yields dipped after ADP (Bloomberg via ad-hoc-news), but the dollar index was near 104.7 and the 10-year near 5.05% earlier today."
     },
     {
-      "title": "Fed hike priced",
-      "text": "Markets price about an 85-91% chance of a 25 bp Fed hike on 9 Dec and about 9-15% for 50 bp (CME FedWatch via Admirals, Mitrade, FXEmpire)."
+      "title": "Fed hike still priced",
+      "text": "Markets still price about an 89% chance of a 25 bp Fed hike on 9 Dec and about 11% for 50 bp (Reuters via rallies.ai); Polymarket shows 95% for 25 bp."
     },
     {
-      "title": "Strong US data",
-      "text": "Job openings (7.74 million) and ISM manufacturing (55.4) both beat forecasts on Tuesday, which pushed gold lower overnight."
+      "title": "Into resistance now",
+      "text": "Price is back in the 3,652-3,684 zone where the 1 Dec rally failed, so buyers still have to prove themselves here."
     },
     {
-      "title": "Some support underneath",
-      "text": "Central banks bought 321 tonnes in Q3 (World Gold Council via FXEmpire), and Hormuz tanker headlines lifted oil, but gold is still about 16% down this year."
+      "title": "Big picture weak",
+      "text": "UBS cut its year-end gold target to 4,250 from 4,500, and gold is still far below its 52-week high of 5,518 (USA TODAY via AOL)."
     },
     {
       "title": "Jobs data ahead",
-      "text": "ISM services on Thursday and the jobs report on Friday at 15:30 SAST can move gold fast either way."
+      "text": "Thursday's ISM services and Friday's jobs report at 15:30 SAST can move gold fast either way."
     }
   ],
   "levels": [
@@ -44,105 +44,108 @@
       "note": "30 Nov high (Admirals)"
     },
     {
-      "price": "3,677-3,694",
+      "price": "3,676-3,684",
       "type": "resistance",
-      "note": "1 Dec high 3,677-3,678 (Admirals), FXEmpire pivot 3,679, Mitrade R1 3,679-3,694"
+      "note": "1 Dec high 3,677-3,678 (Admirals), RoboForex resistance 3,683.80; Global Eye 24 quoted 3,676 after ADP (time UNVERIFIED)"
     },
     {
-      "price": "3,652-3,660",
+      "price": "3,660-3,667",
       "type": "resistance",
-      "note": "FXEmpire widget R1 3,652.71 and COMEX Feb high 3,660 (Admirals)"
+      "note": "COMEX Feb high 3,660 (Admirals); USAGOLD headline says gold climbed to 3,667 today (page not read, UNVERIFIED)"
     },
     {
-      "price": "3,634-3,635",
-      "type": "resistance",
-      "note": "Today's high so far at 13:28 SAST (Admirals)"
-    },
-    {
-      "price": "~3,633",
+      "price": "~3,652",
       "type": "now",
-      "note": "Admirals 3,633.39 at 13:28 SAST; price after the 15:15 SAST ADP release UNVERIFIED"
+      "note": "3,652.43 (+1.3%) per ad-hoc-news, story time about 17:53 SAST; Kitco had 3,645.50 earlier. Live price UNVERIFIED"
     },
     {
-      "price": "3,600-3,620",
+      "price": "3,634-3,639",
       "type": "support",
-      "note": "Round 3,600 (lost in Asia, won back in Europe) and FXEmpire widget pivot 3,620.05"
+      "note": "This morning's high 3,634.5 (Admirals) and RoboForex 3,639.10; old resistance that should now hold"
+    },
+    {
+      "price": "3,600-3,607",
+      "type": "support",
+      "note": "Round 3,600 and the 1 Dec close 3,607.16 (Admirals)"
     },
     {
       "price": "3,583-3,590",
       "type": "support",
-      "note": "1 Dec low 3,587-3,590 (Admirals); Mitrade says a 1H close under 3,583 breaks the bounce"
+      "note": "1 Dec low 3,587-3,590 (Admirals)"
     },
     {
       "price": "3,569-3,571",
       "type": "support",
-      "note": "Today's low (Admirals) and FXEmpire first support 3,571"
+      "note": "Today's Asia low (Admirals) and RoboForex support 3,570"
     },
     {
-      "price": "3,499-3,520",
+      "price": "3,503-3,505",
       "type": "support",
-      "note": "FXEmpire 3,499 and Mitrade S2 3,500-3,520; 20 Nov low 3,503"
+      "note": "20 Nov low 3,503 (Admirals) and RoboForex 3,505"
     },
     {
       "price": "3,424-3,427",
       "type": "support",
-      "note": "25 Nov low, the 52-week low (Admirals)"
+      "note": "25 Nov low, the 52-week low area (Admirals, RoboForex 3,426.41)"
     }
   ],
   "buy": {
-    "title": "Buy plan: dip into 3,600-3,620 holds (counter-trend)",
-    "entry": 3610,
-    "stop": 3592,
-    "target": 3652,
+    "title": "Buy plan: pullback to 3,634-3,639 holds (counter-trend)",
+    "entry": 3638,
+    "stop": 3624,
+    "target": 3677,
     "keys": [
-      { "label": "Buy zone", "value": "3,600-3,620, only after a clear hold" },
-      { "label": "Stop", "value": "Below 3,592" },
-      { "label": "Targets", "value": "3,634, then 3,652 (3,677 if 3,660 breaks)" },
-      { "label": "Cancelled if", "value": "1H candle closes below 3,595" }
+      { "label": "Buy zone", "value": "3,634-3,639, only after a clear hold" },
+      { "label": "Stop", "value": "Below 3,624" },
+      { "label": "Targets", "value": "3,660, then 3,677 (3,704 if 3,684 breaks)" },
+      { "label": "Cancelled if", "value": "1H candle closes below 3,628" }
     ],
     "look": [
-      "This is against the main downtrend and a strong dollar, so use half size or skip it.",
-      "A slow pullback into 3,600-3,620 with lower wicks, not a fast drop through 3,600.",
-      "A higher low on the 15M chart and a close back above 3,625.",
-      "The dollar index easing back under 104.5 and yields slipping.",
-      "Take some profit at 3,634 and move the stop to entry only after that."
+      "This is against the bigger downtrend and a hawkish Fed, so use half size or skip it.",
+      "A slow pullback into 3,634-3,639 with lower wicks, not a fast drop through it.",
+      "A higher low on the 15M chart and a close back above 3,645.",
+      "The dollar index staying under 104.7 and yields slipping after ADP.",
+      "Take some profit at 3,660 and move the stop to entry only after that."
     ],
     "watch": [
-      "Buying at 3,633 right under today's high. Wait for the dip to 3,600-3,620 first.",
-      "A 1H close under 3,583 means the bounce has failed and 3,569-3,571 is next. Step aside.",
+      "Chasing the ADP spike at 3,652 right under resistance. Wait for the pullback first.",
+      "A 1H close under 3,628 means the post-ADP move has faded and 3,600-3,607 is next. Step aside.",
       "Thursday's ISM services at 17:00 SAST and Friday's jobs report at 15:30 SAST can spike price; be flat or small before them.",
       "Moving your stop lower, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,652-3,660 (with the main trend)",
-    "entry": 3655,
-    "stop": 3668,
-    "target": 3605,
+    "title": "Sell plan: rejection at 3,676-3,684 (with the main trend)",
+    "entry": 3678,
+    "stop": 3692,
+    "target": 3640,
     "keys": [
-      { "label": "Sell zone", "value": "Rejection at 3,652-3,660" },
-      { "label": "Stop", "value": "Above 3,668" },
-      { "label": "Targets", "value": "3,620, then 3,605 (3,571 if 3,583 breaks)" },
-      { "label": "Cancelled if", "value": "1H candle closes above 3,665" }
+      { "label": "Sell zone", "value": "Rejection at 3,676-3,684" },
+      { "label": "Stop", "value": "Above 3,692" },
+      { "label": "Targets", "value": "3,660, then 3,640 (3,607 if 3,634 breaks)" },
+      { "label": "Cancelled if", "value": "1H candle closes above 3,690" }
     ],
     "look": [
-      "The bounce stretches into 3,652-3,660 and stalls there.",
-      "A clear 15M rejection wick or a bearish close back under 3,648.",
-      "A 1H lower high under 3,677 with momentum fading.",
-      "The dollar index holding near 104.75 or yields rising again.",
-      "Take some profit at 3,620 and move the stop to entry only after that."
+      "The bounce stretches into 3,676-3,684, where the 1 Dec rally failed, and stalls there.",
+      "A clear 15M rejection wick or a bearish close back under 3,670.",
+      "A 1H lower high under 3,704 with momentum fading.",
+      "The dollar index climbing back toward 104.75 or yields rising again.",
+      "Take some profit at 3,660 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling now at 3,633 in the middle of the range. No rejection at 3,652-3,660, no trade.",
-      "A 1H close above 3,665 means buyers are in control and 3,677-3,694 is next. Do not fight it.",
-      "US data and Fed headlines can jump price through your stop; keep size small around Thursday and Friday's releases.",
+      "Selling now at 3,652 in the middle of the move. No rejection at 3,676-3,684, no trade.",
+      "A 1H close above 3,690 means buyers are in control and 3,704-3,706 is next. Do not fight it.",
+      "A weak jobs report on Friday could push gold up hard; keep size small around Thursday and Friday's releases.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
+    { "name": "Kitco: gold near session highs as ADP says 76k jobs created (2 Dec, 13:21 UTC)", "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november" },
+    { "name": "ad-hoc-news: gold jumps 1.3% as soft ADP hiring cools rate bets (2 Dec)", "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/gold-jumps-1-3-prozent-as-soft-adp-hiring-cools-rate-bets-ahead-of-friday-s-payrolls/70584090" },
+    { "name": "Global Eye 24: ADP payrolls miss at 76,000 and gold jumps (2 Dec)", "url": "https://globaleye24.com/news/adp-payrolls-miss-at-76-000-and-gold-jumps-4106" },
     { "name": "Admirals: XAUUSD today, key levels and NFP scenarios (2 Dec, data to 11:28 UTC)", "url": "https://admiralmarkets.com/analytics/traders-blog/xauusd-today-2-december-2026" },
-    { "name": "Mitrade: gold near 3,600 after ISM, yields and UBS target cut (2 Dec)", "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-3600-ism-yields-ubs-cut" },
-    { "name": "FXEmpire: gold eyes 3,571 support as Fed hike odds build (2 Dec, 06:11 GMT)", "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-eyes-3571-support-as-fed-hike-odds-build-1649047" },
-    { "name": "CNBC: private companies added 76,000 jobs in November (2 Dec)", "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html" }
+    { "name": "RoboForex: XAUUSD forecast for 2 December 2026", "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-12-02/" },
+    { "name": "Rallies.ai: gold recoups earlier losses with US payrolls in focus (2 Dec)", "url": "https://rallies.ai/news/gold-recoups-earlier-losses-with-us-payrolls-in-focus-86461474d1cffcd9" },
+    { "name": "USA TODAY via AOL: gold price today, 2 Dec", "url": "https://www.aol.com/articles/gold-price-today-december-02-110922000.html" }
   ]
 }
