@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-02T01:45:00Z",
-  "asof": "2026-12-02T01:30:00Z",
-  "price": 3578.1,
+  "updated": "2026-12-02T05:37:00Z",
+  "asof": "2026-12-02T05:23:00Z",
+  "price": 3608.0,
   "bias": {
     "direction": "down",
-    "label": "Leaning down below 3,600; new low for the move overnight"
+    "label": "Leaning down while under 3,630; overnight bounce off 3,570"
   },
-  "event": "Wed 2 Dec: US ADP jobs, forecast 80k (about 15:15 SAST, UNVERIFIED time). Thu 3 Dec: ISM services (time UNVERIFIED). Fri 4 Dec: US jobs report at 15:30 SAST, forecast 85-90k. Fed decision 9 Dec, a 25 bp hike about 92% priced.",
+  "event": "Wed 2 Dec: US ADP jobs (about 15:15 SAST, time UNVERIFIED). Thu 3 Dec: ISM services (time UNVERIFIED). Fri 4 Dec: US jobs report at 15:30 SAST. Fed decision 9 Dec, a 25 bp hike about 88-91% priced.",
   "bullets": [
     {
-      "title": "Lost 3,600",
-      "text": "Gold was about 3,578 early on 2 Dec, down 0.8% on the day, after Kitco showed 3,584 at 03:12 SAST (Trading Economics, Kitco; exact time of the 3,578 print UNVERIFIED)."
+      "title": "Bounce off 3,570",
+      "text": "Gold dipped to 3,569.90 overnight and bounced to 3,608 at 07:23 SAST, back above 3,600 (Kitco)."
     },
     {
-      "title": "Rally sold again",
-      "text": "Tuesday's push to 3,668-3,677 was sold, and the day's low reached 3,578.60 (Kitco, TradingNEWS)."
-    },
-    {
-      "title": "Strong jobs data",
-      "text": "JOLTS job openings came in at 7.74 million against about 7.44 million expected, which pushed yields and the dollar up (TradingNEWS, Trading Economics)."
+      "title": "Trend still down",
+      "text": "Gold has now fallen three sessions in a row, and Tuesday's push to 3,677 was sold (Trading Economics, Kitco)."
     },
     {
       "title": "Dollar and yields",
-      "text": "The dollar index is near 104.75 and the US 10-year yield near 5.03-5.08%, both a weight on gold (Trading Economics, TradingNEWS)."
+      "text": "The dollar index is near 104.7, close to a 21-month high, and the US 10-year yield is near 5.05-5.08%, both a weight on gold (Trading Economics, Mitrade, Reuters)."
     },
     {
       "title": "Fed hike priced",
-      "text": "Markets price about a 92% chance of a 25 bp hike on 9 December, with more hikes priced into 2027 (Trading Economics, TradingNEWS)."
+      "text": "After strong job openings, markets price about an 88-91% chance of a 25 bp hike on 9 December and about 9-12% for 50 bp (Trading Economics, Mitrade, Reuters)."
+    },
+    {
+      "title": "Oil and Hormuz",
+      "text": "Iran said three tankers hit mines in the Strait of Hormuz and Brent is near 95 dollars, which adds to inflation and hike worries (Mitrade, Reuters, Trading Economics)."
     },
     {
       "title": "Forecasts cut",
-      "text": "UBS cut its year-end gold forecast to 4,250, a sign of fading bank support (Kitco headline, detail UNVERIFIED)."
+      "text": "UBS cut its year-end gold target from 4,500 to 4,250 but kept 5,000 for the end of 2027 (Mitrade, Kitco)."
     },
     {
       "title": "Jobs week risk",
@@ -39,136 +39,140 @@
   ],
   "levels": [
     {
-      "price": "3,700",
+      "price": "3,677-3,700",
       "type": "resistance",
-      "note": "38.2% retracement and Monday's rejection, the key upside level (TradingNEWS)"
+      "note": "Tuesday's high 3,677 (Kitco), 38.2% retracement at 3,700 (TradingNEWS); Mitrade resistance 3,679-3,694"
     },
     {
-      "price": "3,668-3,677",
+      "price": "3,619-3,650",
       "type": "resistance",
-      "note": "Tuesday's high: 3,668 session high (TradingNEWS), 3,677.20 day high (Kitco)"
+      "note": "Monday's close 3,619-3,628 and the 3,630-3,650 zone a rebound must reclaim (Mitrade)"
     },
     {
-      "price": "3,619-3,628",
+      "price": "3,611",
       "type": "resistance",
-      "note": "Monday's close about 3,619-3,628 (TradingNEWS, Kitco)"
+      "note": "Today's high so far, 3,611.10 (Kitco)"
     },
     {
-      "price": "3,594-3,606",
-      "type": "resistance",
-      "note": "Broken support: 23.6% Fib 3,594, round 3,600 and Tuesday's close about 3,606 (TradingNEWS, Kitco, Trading Economics)"
-    },
-    {
-      "price": "~3,578",
+      "price": "~3,608",
       "type": "now",
-      "note": "Trading Economics 3,578.09 on 2 Dec; Kitco bid 3,584.10 at 03:12 SAST"
+      "note": "Kitco bid 3,608.00 at 07:23 SAST; Trading Economics 3,608-3,613 (time UNVERIFIED)"
     },
     {
-      "price": "3,565",
+      "price": "3,583-3,600",
       "type": "support",
-      "note": "RoboForex H4 local support from 1 Dec"
+      "note": "Round 3,600 and Mitrade's first support 3,583-3,600"
+    },
+    {
+      "price": "3,565-3,570",
+      "type": "support",
+      "note": "Today's low 3,569.90 (Kitco) and RoboForex H4 support 3,565"
     },
     {
       "price": "3,495-3,535",
       "type": "support",
-      "note": "Nov 20 close 3,513.54 (TradingNEWS) and RoboForex daily support 3,495"
+      "note": "Mitrade support 3,500-3,520, Nov 20 close 3,513.54 (TradingNEWS), RoboForex 3,495"
     },
     {
-      "price": "3,426",
+      "price": "3,426-3,460",
       "type": "support",
-      "note": "November low, last week's intraday low 3,426.35 (TradingNEWS)"
+      "note": "Mitrade support 3,440-3,460 and the November low 3,426.35 (TradingNEWS)"
     }
   ],
   "buy": {
-    "title": "Buy plan: 3,565 holds after a sweep (counter-trend)",
-    "entry": 3568,
-    "stop": 3553,
-    "target": 3598,
+    "title": "Buy plan: 3,600 holds on a retest (counter-trend)",
+    "entry": 3598,
+    "stop": 3584,
+    "target": 3628,
     "keys": [
       {
         "label": "Buy zone",
-        "value": "3,565-3,570, only after a sweep and clear hold"
+        "value": "3,594-3,600, only after a retest holds"
       },
       {
         "label": "Stop",
-        "value": "Below 3,553"
+        "value": "Below 3,584"
       },
       {
         "label": "Targets",
-        "value": "3,585, then 3,598"
+        "value": "3,611, then 3,628"
       },
       {
         "label": "Cancelled if",
-        "value": "1H candle closes below 3,555"
+        "value": "1H candle closes below 3,585"
       }
     ],
     "look": [
       "This is against the downtrend, a firm dollar and 5% yields, so use half size or skip it.",
-      "A quick dip under 3,565 that snaps back above 3,570 with a long lower wick.",
-      "A higher low on the 15M chart before you enter.",
+      "Price dips back to 3,594-3,600 and holds with a long lower wick.",
+      "A higher low on the 15M chart above 3,594 before you enter.",
       "The dollar index slipping under 104.5 or a soft ADP number.",
-      "Take some profit at 3,585 and move the stop to entry only after that."
+      "Take some profit at 3,611 and move the stop to entry only after that."
     ],
     "watch": [
-      "Buying just because price looks cheap. Wait for the sweep and the hold.",
-      "A 1H close under 3,555 opens 3,535 and then 3,495-3,513. Step aside.",
-      "A strong ADP at about 15:15 SAST can push gold straight through 3,565; be flat before it.",
+      "Chasing the bounce at 3,608 without a retest. Wait for the level.",
+      "A 1H close under 3,585 opens 3,570 again. Step aside.",
+      "A strong ADP at about 15:15 SAST can push gold straight through 3,600; be flat before it.",
       "Moving your stop lower when price gets close. That turns a small loss into a big one."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,594-3,606 (with the main downtrend)",
-    "entry": 3598,
-    "stop": 3614,
-    "target": 3565,
+    "title": "Sell plan: rejection at 3,620-3,645 (with the main downtrend)",
+    "entry": 3632,
+    "stop": 3652,
+    "target": 3592,
     "keys": [
       {
         "label": "Sell zone",
-        "value": "Rejection on a retest of 3,594-3,606"
+        "value": "Rejection inside 3,620-3,645"
       },
       {
         "label": "Stop",
-        "value": "Above 3,614"
+        "value": "Above 3,652"
       },
       {
         "label": "Targets",
-        "value": "3,580, then 3,565 (3,535 if it breaks)"
+        "value": "3,611, then 3,592 (3,570 if it breaks)"
       },
       {
         "label": "Cancelled if",
-        "value": "1H candle closes above 3,610"
+        "value": "1H candle closes above 3,655"
       }
     ],
     "look": [
-      "Price bounces back into 3,594-3,606 and stalls under 3,600.",
-      "A clear 15M rejection wick or a bearish close back under 3,594.",
-      "A 1H lower high under 3,610 with momentum fading.",
+      "The bounce runs into 3,620-3,645 and stalls under Monday's close area.",
+      "A clear 15M rejection wick or a bearish close back under 3,620.",
+      "A 1H lower high under 3,650 with momentum fading.",
       "The dollar index holding above 104.5 and the 10-year yield above 5%.",
-      "Take some profit at 3,580 and move the stop to entry only after that."
+      "Take some profit at 3,611 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling now at 3,578 near the low with no retest. No retest, no trade.",
-      "A 1H close above 3,610 puts 3,620-3,628 back in play. Do not fight it.",
-      "A weak ADP or a geopolitical headline can spike price through your stop; keep size small.",
+      "Selling now at 3,608 in the middle of the range. No rejection, no trade.",
+      "A 1H close above 3,655 puts 3,677-3,700 back in play. Do not fight it.",
+      "A weak ADP or an Iran headline can spike price through your stop; keep size small.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "Kitco: gold price and day range (1 Dec, 20:12 NY time)",
+      "name": "Kitco: gold price and day range (2 Dec, 00:23 NY time)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
-      "name": "Trading Economics: gold price, dollar index, yields and Fed odds (2 Dec)",
+      "name": "Trading Economics: gold, dollar index, yields and Fed odds (2 Dec)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "name": "TradingNEWS: gold stalls under 3,700 as yields hit 5% (1 Dec)",
-      "url": "https://www.tradingnews.com/news/gold-xau-usd-stalls-at-3630-under-3700-as-yields-hit-5-3785-usd-target-still-in-play"
+      "name": "Mitrade: gold tests 3,600 on ISM, yields and UBS cut (2 Dec)",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-3600-ism-yields-ubs-cut"
     },
     {
-      "name": "RoboForex: XAUUSD forecast, 1 Dec 2026",
-      "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-12-01/"
+      "name": "Mitrade: market news today, 2 Dec 2026",
+      "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-02"
+    },
+    {
+      "name": "Reuters via WHBL: dollar climbs on hawkish Fed bets (2 Dec)",
+      "url": "https://whbl.com/2026/12/01/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets/"
     }
   ]
 }
