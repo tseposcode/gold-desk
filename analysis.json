@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-03T17:35:00Z",
+  "updated": "2026-12-03T21:40:00Z",
   "asof": "2026-12-03T15:00:00Z",
   "price": 3765,
   "bias": {
     "direction": "up",
-    "label": "Leaning up above 3,755 after the ISM data; bigger trend still down"
+    "label": "Leaning up above 3,755 into Friday's jobs report; bigger trend still down"
   },
-  "event": "Fri 4 Dec: US jobs report 15:30 SAST (about 90k expected, from earlier reporting, UNVERIFIED). Fed decision Wed 9 Dec at 21:00 SAST, with a 25 bp hike about 91% priced as of this morning. Today's jobless claims result: UNVERIFIED.",
+  "event": "Fri 4 Dec: US jobs report 15:30 SAST (consensus UNVERIFIED; earlier reporting said about 90k). Fed decision Wed 9 Dec at 21:00 SAST, with a 25 bp hike about 91.5% priced (CME FedWatch via BigGo).",
   "bullets": [
     {
-      "title": "Still climbing",
-      "text": "Kitco says spot gold traded near 3,765 at about 17:00 SAST, up about 2.9% on the day and near the top of its range."
+      "title": "Big up day",
+      "text": "Kitco had spot gold near 3,765 at about 17:00 SAST, up about 2.9% on the day; no later confirmed quote, so tonight's live price is UNVERIFIED."
+    },
+    {
+      "title": "Claims fell",
+      "text": "US jobless claims dropped to 181k against 192k expected, a strong job sign, yet gold held above 3,700 (Kitco)."
     },
     {
       "title": "ISM beat",
-      "text": "ISM services came in at 55.8 against 54.5 expected, yet gold kept rising instead of falling."
+      "text": "ISM services came in at 55.8 against 54.5 expected, but its jobs part shrank to 48.9 and prices eased to 68.5."
     },
     {
-      "title": "Mixed details",
-      "text": "Inside the ISM report, the jobs part fell to 48.9 (shrinking) and the prices part eased to 68.5, which can help the case for a softer Fed."
+      "title": "Soft ADP",
+      "text": "Private jobs grew only 76k against 80k expected, which started today's jump from about 3,664."
     },
     {
-      "title": "Earlier drivers",
-      "text": "A soft ADP jobs report (76k) and a crypto selloff started today's jump from about 3,664 this morning."
+      "title": "Yields high",
+      "text": "The US 10-year yield sat near 5.08% and the dollar near its highest since March 2025 (Reuters, as reported); this caps gold's upside."
     },
     {
       "title": "Fed hike priced",
-      "text": "Markets this morning priced about 91% for a 25 bp Fed hike on 9 Dec, which still weighs on gold over the bigger picture."
-    },
-    {
-      "title": "Stretched move",
-      "text": "After a near 3% day, buying at the high carries a big risk of a sharp pullback; the live price after 17:00 SAST is UNVERIFIED."
+      "text": "Markets price about 91.5% for a 25 bp hike on 9 Dec, which still weighs on gold over the bigger picture."
     },
     {
       "title": "Jobs report Friday",
@@ -46,7 +46,7 @@
     {
       "price": "~3,765",
       "type": "now",
-      "note": "Kitco 3,764.79 at about 17:00 SAST, near today's high. Live price UNVERIFIED"
+      "note": "Kitco 3,764.79 at about 17:00 SAST, near today's high; Comex futures near 3,779 (BigGo). Live price UNVERIFIED"
     },
     {
       "price": "3,754-3,757",
@@ -117,7 +117,7 @@
     "watch": [
       "Buying now at the top of a near 3% day. Wait for the pullback.",
       "A 1H close under 3,738 means the move is fading and 3,725 then 3,700 are next. Step aside.",
-      "Friday's jobs report at 15:30 SAST can swing price fast; be flat or small before it.",
+      "Friday's jobs report at 15:30 SAST can swing price fast; be flat or small before it. It is late now, so don't trade tired or hungry.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
@@ -160,6 +160,18 @@
   },
   "sources": [
     {
+      "name": "Kitco: gold holding gains above 3,700 as jobless claims fall to 181k (3 Dec, 15:45 SAST)",
+      "url": "https://www.kitco.com/news/article/2026-12-03/gold-prices-holding-gains-above-3700-even-us-jobless-claims-falls-fresh"
+    },
+    {
+      "name": "BigGo Finance: gold surges past 3,760, Fed hike odds 91.5% (3 Dec, updated 19:01 SAST)",
+      "url": "https://finance.biggo.com/news/3780d300-689f-43f4-8115-1848ef858ae9"
+    },
+    {
+      "name": "The Library: gold daily briefing, dollar and yields snapshot (3 Dec, 17:11 SAST)",
+      "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-surges-above-3750-to-a-two-week-high-ahead-of-payrolls-dec-3-2026/"
+    },
+    {
       "name": "Kitco: gold rises to 3,765 after ISM services PMI improves to 55.8 (3 Dec, 17:00 SAST)",
       "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
     },
@@ -174,14 +186,6 @@
     {
       "name": "World Today Journal: gold surges past 3,700 as yields fall (3 Dec, 14:52 SAST)",
       "url": "https://world-today-journal.com/gold-surges-past-3700-as-yields-fall-and-traders-await-jobs-data-fed-decision/"
-    },
-    {
-      "name": "PiQ: gold edges higher to 3,680 ahead of US payrolls (3 Dec, 12:01 SAST)",
-      "url": "https://piqmarkets.com/story/gold-edges-higher-to-3-680-an-ounce-ahead-of-us-payrolls"
-    },
-    {
-      "name": "Startup Fortune: gold holds near 3,660 ahead of payrolls (3 Dec, 09:12 SAST)",
-      "url": "https://startupfortune.com/gold-holds-near-3660-as-traders-wait-on-fridays-us-payrolls-report/"
     },
     {
       "name": "FXBrokerTrust: gold rebounds near 3,667, bulls eye 3,700 (3 Dec)",
