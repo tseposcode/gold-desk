@@ -1,72 +1,68 @@
 {
-  "updated": "2026-12-04T05:40:00Z",
-  "asof": "2026-12-04T03:48:00Z",
-  "price": 3689,
+  "updated": "2026-12-04T09:40:00Z",
+  "asof": "2026-12-04T07:46:00Z",
+  "price": 3633,
   "bias": {
     "direction": "down",
-    "label": "Leaning down below 3,700 into today's jobs report"
+    "label": "Leaning down below 3,650 into today's jobs report"
   },
-  "event": "Today, Fri 4 Dec: US jobs report at 15:30 SAST (Mitrade consensus about 90k, unemployment 4.1%). Fed decision Wed 9 Dec at 21:00 SAST.",
+  "event": "Today, Fri 4 Dec: US jobs report at 15:30 SAST (consensus about 90k, unemployment 4.1%), then UMich sentiment at 17:00 SAST. Fed decision Wed 9 Dec at 21:00 SAST.",
   "bullets": [
     {
-      "title": "Jump fading",
-      "text": "Gold fell 1.1% to 3,689 by 05:48 SAST (Reuters), giving back much of Thursday's jump to about 3,765."
+      "title": "Sharp drop",
+      "text": "Spot gold fell 2.25% to 3,650 by 07:53 SAST (Anadolu) and traded near 3,633 by 09:46 SAST."
     },
     {
-      "title": "Below 3,700",
-      "text": "Price has slipped back under the 3,700 round number in Asia, ending a two-day winning run (FinScans)."
+      "title": "Jump erased",
+      "text": "Thursday's haven jump, sparked by a bitcoin crash, is mostly gone as traders take profit before the jobs data."
     },
     {
       "title": "Dollar strong",
-      "text": "The dollar hit a 21-month high on Friday and the dollar index is near 105, which holds gold back."
-    },
-    {
-      "title": "Yields high",
-      "text": "The US 10-year yield is near 5.08% (Mitrade), and high real yields weigh on gold."
+      "text": "The dollar index touched 105.23, a 21-month high, which weighs on gold."
     },
     {
       "title": "Fed hike priced",
-      "text": "CME FedWatch shows 92.5% for a 25 bp hike next week and 7.5% for 50 bp (Reuters)."
+      "text": "CME FedWatch shows 92.5% for a 25 bp hike next week and 7.5% for 50 bp (Reuters, via ANC)."
     },
     {
       "title": "Jobs report today",
-      "text": "At 15:30 SAST a strong number could push gold lower fast, and a weak one could lift it back above 3,700."
+      "text": "At 15:30 SAST a strong number could push gold under 3,600, and a weak one could lift it back toward 3,665."
     },
     {
-      "title": "Some support",
-      "text": "Gulf tanker attacks and central-bank buying still give gold some safe-haven support."
+      "title": "Silver hit too",
+      "text": "Spot silver fell almost 5% to about 43.30, showing broad metals selling today."
     }
   ],
   "levels": [
     {
-      "price": "3,760-3,785",
-      "type": "resistance",
-      "note": "Thursday's high 3,764.79 and Mitrade's first resistance zone"
-    },
-    {
-      "price": "3,730-3,733",
-      "type": "resistance",
-      "note": "Thursday's close about 3,732.70 and the 23.6% Fibonacci near 3,730 (FinScans)"
-    },
-    {
       "price": "3,700-3,706",
       "type": "resistance",
-      "note": "Round 3,700, lost in Asia today, and the 30 Nov high 3,703.70 (Kitco)"
+      "note": "Round 3,700 and the 30 Nov high, lost in Asia today"
     },
     {
-      "price": "~3,689",
-      "type": "now",
-      "note": "Reuters spot 3,689.02 at 05:48 SAST, down 1.1%"
-    },
-    {
-      "price": "3,679-3,694",
-      "type": "support",
-      "note": "Mitrade's first support zone, where price sits now"
+      "price": "3,680-3,690",
+      "type": "resistance",
+      "note": "Early Friday price 3,689 (Reuters) and the futures 23.6% Fibonacci, about 3,684 in spot terms (UNVERIFIED conversion)"
     },
     {
       "price": "3,663-3,668",
+      "type": "resistance",
+      "note": "Thursday's base before the jump, broken this morning"
+    },
+    {
+      "price": "3,650",
+      "type": "resistance",
+      "note": "Spot level at 07:53 SAST after the 2.25% drop (Anadolu)"
+    },
+    {
+      "price": "~3,633",
+      "type": "now",
+      "note": "Spot near 3,633 at 09:46 SAST (Swissquote, via ANC)"
+    },
+    {
+      "price": "3,625-3,630",
       "type": "support",
-      "note": "Thursday's base before the jump and the 1-2 Dec highs"
+      "note": "Futures 38.2% Fibonacci 3,659, about 3,629 in spot terms (UNVERIFIED conversion)"
     },
     {
       "price": "3,600",
@@ -77,98 +73,79 @@
       "price": "3,565-3,582",
       "type": "support",
       "note": "The 2 Dec low 3,576.04 (FXBrokerTrust) and Mitrade's second support zone"
+    },
+    {
+      "price": "~3,540",
+      "type": "support",
+      "note": "Futures 61.8% Fibonacci 3,570, about 3,540 in spot terms (UNVERIFIED conversion); a break means the rally failed"
     }
   ],
   "buy": {
-    "title": "Buy plan: hold at 3,663-3,668 (counter-trend)",
-    "entry": 3668,
-    "stop": 3652,
-    "target": 3700,
+    "title": "Buy plan: hold at 3,600 after the jobs report (counter-trend)",
+    "entry": 3602,
+    "stop": 3585,
+    "target": 3650,
     "keys": [
-      {
-        "label": "Buy zone",
-        "value": "3,663-3,668, only after a clear hold"
-      },
-      {
-        "label": "Stop",
-        "value": "Below 3,652"
-      },
-      {
-        "label": "Targets",
-        "value": "3,689, then 3,700"
-      },
-      {
-        "label": "Cancelled if",
-        "value": "1H candle closes below 3,655"
-      }
+      { "label": "Buy zone", "value": "3,600-3,605, only after a clear hold" },
+      { "label": "Stop", "value": "Below 3,585" },
+      { "label": "Targets", "value": "3,630, then 3,650" },
+      { "label": "Cancelled if", "value": "1H candle closes below 3,590" }
     ],
     "look": [
       "This goes against today's bias, so use half size or skip it.",
-      "Price dips into 3,663-3,668 and shows lower wicks, not a fast drop through it.",
-      "A higher low on the 15M chart and a close back above 3,680.",
-      "The dollar or yields easing during London.",
-      "Take some profit near 3,689 and move the stop to entry only after that."
+      "Wait until after 15:30 SAST; only buy once the jobs spike has settled.",
+      "Price dips to 3,600 and shows lower wicks, then a 15M close back above 3,612.",
+      "The dollar or yields falling after the jobs number.",
+      "Take some profit near 3,630 and move the stop to entry only after that."
     ],
     "watch": [
-      "Buying in the hour before 15:30 SAST. The jobs report can wipe the setup in seconds; be flat or small.",
-      "A 1H close under 3,655 means Thursday's whole jump is gone and 3,600 is next. Step aside.",
+      "Buying before 15:30 SAST. The jobs report can wipe the setup in seconds.",
+      "A 1H close under 3,590 opens 3,576 and 3,565. Step aside.",
       "A strong jobs number lifts the dollar and yields, which hits gold fast.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,700-3,706 (with the bias)",
-    "entry": 3700,
-    "stop": 3715,
-    "target": 3666,
+    "title": "Sell plan: rejection at 3,663-3,668 (with the bias)",
+    "entry": 3663,
+    "stop": 3678,
+    "target": 3605,
     "keys": [
-      {
-        "label": "Sell zone",
-        "value": "Rejection at 3,700-3,706"
-      },
-      {
-        "label": "Stop",
-        "value": "Above 3,715"
-      },
-      {
-        "label": "Targets",
-        "value": "3,680, then 3,666"
-      },
-      {
-        "label": "Cancelled if",
-        "value": "1H candle closes above 3,712"
-      }
+      { "label": "Sell zone", "value": "Rejection at 3,663-3,668" },
+      { "label": "Stop", "value": "Above 3,678" },
+      { "label": "Targets", "value": "3,633, then 3,605" },
+      { "label": "Cancelled if", "value": "1H candle closes above 3,675" }
     ],
     "look": [
-      "Price bounces back to 3,700-3,706 and shows a clear 15M rejection wick.",
-      "A 15M close back under 3,695 and a lower high on the 15M chart.",
-      "The dollar firming or yields rising during London.",
+      "Price bounces back to 3,663-3,668 and shows a clear 15M rejection wick.",
+      "A 15M close back under 3,655 and a lower high on the 15M chart.",
+      "The dollar firming or yields rising.",
       "Use normal size at most; the jobs report later today adds risk.",
-      "Take some profit at 3,680 and move the stop to entry only after that."
+      "Take some profit at 3,633 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling without a rejection just because the trend is down. No wick, no trade.",
-      "A 1H close above 3,712 puts 3,730 back in play. Do not fight it.",
+      "Selling at the lows just because gold is falling. No pullback and no wick, no trade.",
+      "A 1H close above 3,675 puts 3,690 back in play. Do not fight it.",
       "A weak jobs number at 15:30 SAST could spike gold through the stop; be flat or small around it.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
+      "name": "ANC: gold falls before payrolls as dollar hits 21-month high (4 Dec, cites Reuters, Anadolu, Swissquote)",
+      "url": "https://ancstockinvestments.com/blog/2026/12/04/gold-falls-before-payrolls-dollar-21-month-high/"
+    },
+    {
+      "name": "Crypto Briefing: gold drops over 2% as strong dollar hits demand ahead of US payrolls (4 Dec)",
+      "url": "https://cryptobriefing.com/gold-drops-over-2-as-strong-dollar-impacts-demand-ahead-of-us-payrolls/"
+    },
+    {
       "name": "Business Recorder (Reuters): gold eases as dollar firms ahead of US payrolls data (4 Dec)",
       "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
     },
     {
-      "name": "FinScans: gold slips below 3,700 as US dollar hits 21-month high ahead of NFP (4 Dec)",
-      "url": "https://finscans.com/news/2026/12/04/gold-slips-below-3700-as-us-dollar-hits-21-month-high-ahead"
-    },
-    {
       "name": "Mitrade: gold tops 3,765 on weak services hiring, levels and NFP consensus (4 Dec)",
       "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
-    },
-    {
-      "name": "Goodreturns: gold and silver live, 4 Dec (dollar index near 105)",
-      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html"
     },
     {
       "name": "FXBrokerTrust: gold slips as dollar hits 21-month high (2 Dec, for the 3,576 low)",
