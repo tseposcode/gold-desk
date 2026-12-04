@@ -1,183 +1,178 @@
 {
-  "updated": "2026-12-04T01:45:00Z",
-  "asof": "2026-12-04T01:40:00Z",
-  "price": 3744,
+  "updated": "2026-12-04T05:40:00Z",
+  "asof": "2026-12-04T03:48:00Z",
+  "price": 3689,
   "bias": {
-    "direction": "up",
-    "label": "Leaning up above 3,725 into today's jobs report; bigger trend still down"
+    "direction": "down",
+    "label": "Leaning down below 3,700 into today's jobs report"
   },
-  "event": "Today, Fri 4 Dec: US jobs report at 15:30 SAST (consensus about 90k, unemployment 4.1%, per FXBrokerTrust). Fed decision Wed 9 Dec at 21:00 SAST, with at least a 25 bp hike fully priced.",
+  "event": "Today, Fri 4 Dec: US jobs report at 15:30 SAST (Mitrade consensus about 90k, unemployment 4.1%). Fed decision Wed 9 Dec at 21:00 SAST.",
   "bullets": [
     {
-      "title": "Gave some back",
-      "text": "Gold hit about 3,778 on Thursday but closed at 3,733, so sellers took back about half the jump (FXBrokerTrust)."
+      "title": "Jump fading",
+      "text": "Gold fell 1.1% to 3,689 by 05:48 SAST (Reuters), giving back much of Thursday's jump to about 3,765."
     },
     {
-      "title": "Quiet Asia",
-      "text": "Early Friday gold was near 3,728, then about 3,744 on Trading Economics; the time of that quote is UNVERIFIED."
+      "title": "Below 3,700",
+      "text": "Price has slipped back under the 3,700 round number in Asia, ending a two-day winning run (FinScans)."
     },
     {
       "title": "Dollar strong",
-      "text": "The dollar index touched 105.10, its highest since March 2025, which usually holds gold back."
+      "text": "The dollar hit a 21-month high on Friday and the dollar index is near 105, which holds gold back."
     },
     {
       "title": "Yields high",
-      "text": "The US 10-year yield is near 5.08-5.11%, close to its highest since 19 November."
+      "text": "The US 10-year yield is near 5.08% (Mitrade), and high real yields weigh on gold."
     },
     {
       "title": "Fed hike priced",
-      "text": "Markets fully price at least a 25 bp hike next week, with a 50 bp move at about 8% on CME FedWatch."
+      "text": "CME FedWatch shows 92.5% for a 25 bp hike next week and 7.5% for 50 bp (Reuters)."
     },
     {
       "title": "Jobs report today",
-      "text": "At 15:30 SAST a weak number could push gold back toward 3,778, and a strong one could drag it to 3,700."
+      "text": "At 15:30 SAST a strong number could push gold lower fast, and a weak one could lift it back above 3,700."
     },
     {
-      "title": "Other support",
-      "text": "A crypto sell-off, Gulf tanker attacks and central-bank buying are helping gold as a safe place."
+      "title": "Some support",
+      "text": "Gulf tanker attacks and central-bank buying still give gold some safe-haven support."
     }
   ],
   "levels": [
     {
-      "price": "3,800",
+      "price": "3,760-3,785",
       "type": "resistance",
-      "note": "Round number above Thursday's high (UNVERIFIED as resistance)"
+      "note": "Thursday's high 3,764.79 and Mitrade's first resistance zone"
     },
     {
-      "price": "3,775-3,780",
+      "price": "3,730-3,733",
       "type": "resistance",
-      "note": "Thursday's high near 3,778 (FXBrokerTrust); Feb futures settled 3,770.90"
-    },
-    {
-      "price": "3,765",
-      "type": "resistance",
-      "note": "Kitco's 3,764.79 on Thursday afternoon, where the rally stalled before the pullback"
-    },
-    {
-      "price": "~3,744",
-      "type": "now",
-      "note": "Trading Economics 3,744.52, up about 0.3%; quote time UNVERIFIED"
-    },
-    {
-      "price": "3,728-3,733",
-      "type": "support",
-      "note": "Thursday's close 3,733.27 and early Asia low area near 3,728"
-    },
-    {
-      "price": "3,725",
-      "type": "support",
-      "note": "Last week's high 3,725.70 (NowPrice panel as of 2 Dec)"
+      "note": "Thursday's close about 3,732.70 and the 23.6% Fibonacci near 3,730 (FinScans)"
     },
     {
       "price": "3,700-3,706",
-      "type": "support",
-      "note": "Round 3,700 and the 30 Nov high 3,703.70 (Kitco), the big support for buyers"
+      "type": "resistance",
+      "note": "Round 3,700, lost in Asia today, and the 30 Nov high 3,703.70 (Kitco)"
     },
     {
-      "price": "3,680",
-      "type": "support",
-      "note": "Thursday morning's price area 3,680 before the jump"
+      "price": "~3,689",
+      "type": "now",
+      "note": "Reuters spot 3,689.02 at 05:48 SAST, down 1.1%"
     },
     {
-      "price": "3,660-3,668",
+      "price": "3,679-3,694",
       "type": "support",
-      "note": "Thursday's base near 3,663 and the 1-2 Dec highs 3,667-3,668"
+      "note": "Mitrade's first support zone, where price sits now"
+    },
+    {
+      "price": "3,663-3,668",
+      "type": "support",
+      "note": "Thursday's base before the jump and the 1-2 Dec highs"
+    },
+    {
+      "price": "3,600",
+      "type": "support",
+      "note": "Round number gold reclaimed on 2 Dec"
+    },
+    {
+      "price": "3,565-3,582",
+      "type": "support",
+      "note": "The 2 Dec low 3,576.04 (FXBrokerTrust) and Mitrade's second support zone"
     }
   ],
   "buy": {
-    "title": "Buy plan: dip holds at 3,725-3,733 (with the bias)",
-    "entry": 3728,
-    "stop": 3704,
-    "target": 3778,
+    "title": "Buy plan: hold at 3,663-3,668 (counter-trend)",
+    "entry": 3668,
+    "stop": 3652,
+    "target": 3700,
     "keys": [
       {
         "label": "Buy zone",
-        "value": "3,725-3,733, only after a clear hold"
+        "value": "3,663-3,668, only after a clear hold"
       },
       {
         "label": "Stop",
-        "value": "Below 3,704"
+        "value": "Below 3,652"
       },
       {
         "label": "Targets",
-        "value": "3,765, then 3,778"
+        "value": "3,689, then 3,700"
       },
       {
         "label": "Cancelled if",
-        "value": "1H candle closes below 3,720"
+        "value": "1H candle closes below 3,655"
       }
     ],
     "look": [
-      "Price dips into 3,725-3,733 and shows lower wicks, not a fast drop through it.",
-      "A higher low on the 15M chart and a close back above 3,744.",
+      "This goes against today's bias, so use half size or skip it.",
+      "Price dips into 3,663-3,668 and shows lower wicks, not a fast drop through it.",
+      "A higher low on the 15M chart and a close back above 3,680.",
       "The dollar or yields easing during London.",
-      "The monthly trend is down and the Fed is hiking, so use normal or half size, not more.",
-      "Take some profit near 3,765 and move the stop to entry only after that."
+      "Take some profit near 3,689 and move the stop to entry only after that."
     ],
     "watch": [
       "Buying in the hour before 15:30 SAST. The jobs report can wipe the setup in seconds; be flat or small.",
-      "A 1H close under 3,720 means Thursday's jump is fading and 3,700 is next. Step aside.",
+      "A 1H close under 3,655 means Thursday's whole jump is gone and 3,600 is next. Step aside.",
       "A strong jobs number lifts the dollar and yields, which hits gold fast.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,765-3,778 (counter-trend)",
-    "entry": 3765,
-    "stop": 3782,
-    "target": 3730,
+    "title": "Sell plan: rejection at 3,700-3,706 (with the bias)",
+    "entry": 3700,
+    "stop": 3715,
+    "target": 3666,
     "keys": [
       {
         "label": "Sell zone",
-        "value": "Rejection at 3,765-3,778"
+        "value": "Rejection at 3,700-3,706"
       },
       {
         "label": "Stop",
-        "value": "Above 3,782"
+        "value": "Above 3,715"
       },
       {
         "label": "Targets",
-        "value": "3,744, then 3,730"
+        "value": "3,680, then 3,666"
       },
       {
         "label": "Cancelled if",
-        "value": "1H candle closes above 3,780"
+        "value": "1H candle closes above 3,712"
       }
     ],
     "look": [
-      "This goes against the short-term bias, so use half size or skip it.",
-      "Price returns to 3,765-3,778 and shows a clear 15M rejection wick, like Thursday's.",
-      "A 15M close back under 3,760 and a lower high on the 15M chart.",
-      "The dollar firming or yields rising.",
-      "Take some profit at 3,744 and move the stop to entry only after that."
+      "Price bounces back to 3,700-3,706 and shows a clear 15M rejection wick.",
+      "A 15M close back under 3,695 and a lower high on the 15M chart.",
+      "The dollar firming or yields rising during London.",
+      "Use normal size at most; the jobs report later today adds risk.",
+      "Take some profit at 3,680 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling without a rejection just because price looks high. No wick, no trade.",
-      "A 1H close above 3,780 opens the way to 3,800. Do not fight it.",
-      "A weak jobs number at 15:30 SAST could spike gold through the stop; keep size small around it.",
+      "Selling without a rejection just because the trend is down. No wick, no trade.",
+      "A 1H close above 3,712 puts 3,730 back in play. Do not fight it.",
+      "A weak jobs number at 15:30 SAST could spike gold through the stop; be flat or small around it.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "FXBrokerTrust: gold rebounds to two-week high ahead of non-farm payrolls (4 Dec, early Asia)",
-      "url": "https://www.fxbrokertrust.com/insights/gold-rebounds-to-twoweek-high-ahead-of-nonfarm-payrolls"
+      "name": "Business Recorder (Reuters): gold eases as dollar firms ahead of US payrolls data (4 Dec)",
+      "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
     },
     {
-      "name": "Trading Economics: gold price, dollar index and 10-year yield (4 Dec)",
-      "url": "https://tradingeconomics.com/commodity/gold"
+      "name": "FinScans: gold slips below 3,700 as US dollar hits 21-month high ahead of NFP (4 Dec)",
+      "url": "https://finscans.com/news/2026/12/04/gold-slips-below-3700-as-us-dollar-hits-21-month-high-ahead"
     },
     {
-      "name": "Kitco: gold rises to 3,765 after ISM services PMI improves to 55.8 (3 Dec)",
-      "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
+      "name": "Mitrade: gold tops 3,765 on weak services hiring, levels and NFP consensus (4 Dec)",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
     },
     {
-      "name": "Kitco: gold holding gains above 3,700 as jobless claims fall to 181k (3 Dec)",
-      "url": "https://www.kitco.com/news/article/2026-12-03/gold-prices-holding-gains-above-3700-even-us-jobless-claims-falls-fresh"
+      "name": "Goodreturns: gold and silver live, 4 Dec (dollar index near 105)",
+      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html"
     },
     {
-      "name": "FinanceFeeds: week ahead, payrolls Friday 4 Dec at 15:30 SAST (29 Nov)",
-      "url": "https://financefeeds.com/gold-price-today-3653-sunday-week-ahead-6-percent-november-loss-payrolls-4-december-bull-3742-bear-3567/"
+      "name": "FXBrokerTrust: gold slips as dollar hits 21-month high (2 Dec, for the 3,576 low)",
+      "url": "https://www.fxbrokertrust.com/insights/gold-slips-as-dollar-hits-21month-high-ahead-of-us-jobs-data"
     }
   ]
 }
