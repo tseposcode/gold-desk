@@ -1,68 +1,73 @@
 {
-  "updated": "2026-12-04T09:40:00Z",
-  "asof": "2026-12-04T07:46:00Z",
+  "updated": "2026-12-04T13:36:00Z",
+  "asof": "2026-12-04T13:15:00Z",
   "price": 3633,
   "bias": {
     "direction": "down",
-    "label": "Leaning down below 3,650 into today's jobs report"
+    "label": "Leaning down below 3,653; jobs result UNVERIFIED"
   },
-  "event": "Today, Fri 4 Dec: US jobs report at 15:30 SAST (consensus about 90k, unemployment 4.1%), then UMich sentiment at 17:00 SAST. Fed decision Wed 9 Dec at 21:00 SAST.",
+  "event": "The US jobs report came out at 15:30 SAST today; I could not find the result yet (UNVERIFIED). Next: UMich sentiment at 17:00 SAST today, then the Fed decision Wed 9 Dec at 21:00 SAST.",
   "bullets": [
     {
-      "title": "Sharp drop",
-      "text": "Spot gold fell 2.25% to 3,650 by 07:53 SAST (Anadolu) and traded near 3,633 by 09:46 SAST."
+      "title": "Big down day",
+      "text": "Spot gold is down about 3% today, from an open near 3,755 to a low of 3,630.55 (FXBrokerTrust)."
     },
     {
-      "title": "Jump erased",
-      "text": "Thursday's haven jump, sparked by a bitcoin crash, is mostly gone as traders take profit before the jobs data."
+      "title": "Price now",
+      "text": "A live chart showed about 3,633 at 15:15 SAST, just before the jobs data (UNVERIFIED snapshot)."
     },
     {
       "title": "Dollar strong",
-      "text": "The dollar index touched 105.23, a 21-month high, which weighs on gold."
+      "text": "The dollar hit a 21-month high and is set for its longest weekly winning run in almost two years (RTTNews)."
     },
     {
       "title": "Fed hike priced",
-      "text": "CME FedWatch shows 92.5% for a 25 bp hike next week and 7.5% for 50 bp (Reuters, via ANC)."
+      "text": "CME FedWatch shows 92.5% for a 25 bp hike on 9 Dec, and most economists in a Reuters poll expect another one after it (FXEmpire)."
     },
     {
-      "title": "Jobs report today",
-      "text": "At 15:30 SAST a strong number could push gold under 3,600, and a weak one could lift it back toward 3,665."
+      "title": "Jobs data out",
+      "text": "Consensus was about 90k after 165k last month; a strong print favours the dollar, a weak one could bounce gold, but the actual number is UNVERIFIED."
     },
     {
-      "title": "Silver hit too",
-      "text": "Spot silver fell almost 5% to about 43.30, showing broad metals selling today."
+      "title": "Key line 3,653",
+      "text": "FXEmpire says gold must get back above 3,653 to ease the pressure, with first support at 3,618."
     }
   ],
   "levels": [
     {
-      "price": "3,700-3,706",
+      "price": "3,700-3,704",
       "type": "resistance",
-      "note": "Round 3,700 and the 30 Nov high, lost in Asia today"
+      "note": "Round 3,700 and FXEmpire's first resistance 3,704"
     },
     {
-      "price": "3,680-3,690",
+      "price": "~3,669",
       "type": "resistance",
-      "note": "Early Friday price 3,689 (Reuters) and the futures 23.6% Fibonacci, about 3,684 in spot terms (UNVERIFIED conversion)"
+      "note": "FXBrokerTrust daily S1 3,668.93, near Thursday's base before the jump"
     },
     {
-      "price": "3,663-3,668",
+      "price": "3,653",
       "type": "resistance",
-      "note": "Thursday's base before the jump, broken this morning"
+      "note": "FXEmpire pivot; a close back above it eases the selling"
     },
     {
-      "price": "3,650",
+      "price": "3,640-3,644",
       "type": "resistance",
-      "note": "Spot level at 07:53 SAST after the 2.25% drop (Anadolu)"
+      "note": "5 and 10 moving averages (FXBrokerTrust) and this morning's 3,644 prints"
     },
     {
       "price": "~3,633",
       "type": "now",
-      "note": "Spot near 3,633 at 09:46 SAST (Swissquote, via ANC)"
+      "note": "Live chart snapshot at 15:15 SAST, before the jobs data (UNVERIFIED)"
     },
     {
-      "price": "3,625-3,630",
+      "price": "3,630",
       "type": "support",
-      "note": "Futures 38.2% Fibonacci 3,659, about 3,629 in spot terms (UNVERIFIED conversion)"
+      "note": "Today's low 3,630.55 (FXBrokerTrust)"
+    },
+    {
+      "price": "3,618",
+      "type": "support",
+      "note": "FXEmpire first support below the 3,653 pivot"
     },
     {
       "price": "3,600",
@@ -70,82 +75,77 @@
       "note": "Round number gold reclaimed on 2 Dec"
     },
     {
-      "price": "3,565-3,582",
+      "price": "3,576-3,583",
       "type": "support",
-      "note": "The 2 Dec low 3,576.04 (FXBrokerTrust) and Mitrade's second support zone"
-    },
-    {
-      "price": "~3,540",
-      "type": "support",
-      "note": "Futures 61.8% Fibonacci 3,570, about 3,540 in spot terms (UNVERIFIED conversion); a break means the rally failed"
+      "note": "The 2 Dec low 3,576.04 and FXBrokerTrust daily S2 3,583.16"
     }
   ],
   "buy": {
-    "title": "Buy plan: hold at 3,600 after the jobs report (counter-trend)",
-    "entry": 3602,
-    "stop": 3585,
-    "target": 3650,
+    "title": "Buy plan: hold at 3,618 after the jobs spike (counter-trend)",
+    "entry": 3620,
+    "stop": 3604,
+    "target": 3653,
     "keys": [
-      { "label": "Buy zone", "value": "3,600-3,605, only after a clear hold" },
-      { "label": "Stop", "value": "Below 3,585" },
-      { "label": "Targets", "value": "3,630, then 3,650" },
-      { "label": "Cancelled if", "value": "1H candle closes below 3,590" }
+      { "label": "Buy zone", "value": "3,618-3,622, only after a clear hold" },
+      { "label": "Stop", "value": "Below 3,604" },
+      { "label": "Targets", "value": "3,642, then 3,653" },
+      { "label": "Cancelled if", "value": "1H candle closes below 3,610" }
     ],
     "look": [
       "This goes against today's bias, so use half size or skip it.",
-      "Wait until after 15:30 SAST; only buy once the jobs spike has settled.",
-      "Price dips to 3,600 and shows lower wicks, then a 15M close back above 3,612.",
-      "The dollar or yields falling after the jobs number.",
-      "Take some profit near 3,630 and move the stop to entry only after that."
+      "Let the jobs spike settle first; give it at least 30 minutes after 15:30 SAST.",
+      "Price dips into 3,618-3,622, shows lower wicks, then a 15M close back above 3,630.",
+      "The dollar or yields easing after the jobs number.",
+      "Take some profit near 3,642 and move the stop to entry only after that."
     ],
     "watch": [
-      "Buying before 15:30 SAST. The jobs report can wipe the setup in seconds.",
-      "A 1H close under 3,590 opens 3,576 and 3,565. Step aside.",
-      "A strong jobs number lifts the dollar and yields, which hits gold fast.",
+      "Buying straight into the jobs candle. Wait for the dust to settle.",
+      "A 1H close under 3,610 opens 3,600 and 3,583. Step aside.",
+      "UMich data at 17:00 SAST can move the dollar again.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,663-3,668 (with the bias)",
-    "entry": 3663,
-    "stop": 3678,
-    "target": 3605,
+    "title": "Sell plan: rejection at 3,653-3,660 (with the bias)",
+    "entry": 3653,
+    "stop": 3672,
+    "target": 3600,
     "keys": [
-      { "label": "Sell zone", "value": "Rejection at 3,663-3,668" },
-      { "label": "Stop", "value": "Above 3,678" },
-      { "label": "Targets", "value": "3,633, then 3,605" },
-      { "label": "Cancelled if", "value": "1H candle closes above 3,675" }
+      { "label": "Sell zone", "value": "Rejection at 3,653-3,660" },
+      { "label": "Stop", "value": "Above 3,672" },
+      { "label": "Targets", "value": "3,618, then 3,600" },
+      { "label": "Cancelled if", "value": "1H candle closes above 3,665" }
     ],
     "look": [
-      "Price bounces back to 3,663-3,668 and shows a clear 15M rejection wick.",
-      "A 15M close back under 3,655 and a lower high on the 15M chart.",
-      "The dollar firming or yields rising.",
-      "Use normal size at most; the jobs report later today adds risk.",
-      "Take some profit at 3,633 and move the stop to entry only after that."
+      "Price bounces back to 3,653-3,660 and shows a clear 15M rejection wick.",
+      "A 15M close back under 3,645 and a lower high on the 15M chart.",
+      "The dollar firming or yields rising after the jobs data.",
+      "Use normal size at most; the jobs and UMich data keep moves wild today.",
+      "Take some profit at 3,618 and move the stop to entry only after that."
     ],
     "watch": [
-      "Selling at the lows just because gold is falling. No pullback and no wick, no trade.",
-      "A 1H close above 3,675 puts 3,690 back in play. Do not fight it.",
-      "A weak jobs number at 15:30 SAST could spike gold through the stop; be flat or small around it.",
+      "Selling at the lows near 3,630 just because gold is falling. No pullback and no wick, no trade.",
+      "A 1H close above 3,665 puts 3,700 back in play. Do not fight it.",
+      "A weak jobs number can spike gold through the stop fast.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "ANC: gold falls before payrolls as dollar hits 21-month high (4 Dec, cites Reuters, Anadolu, Swissquote)",
-      "url": "https://ancstockinvestments.com/blog/2026/12/04/gold-falls-before-payrolls-dollar-21-month-high/"
+      "name": "FXEmpire: gold and silver forecast, dollar firms before US NFP, can gold hold 3,653? (4 Dec)",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-hold-3653-1649716"
     },
     {
-      "name": "Crypto Briefing: gold drops over 2% as strong dollar hits demand ahead of US payrolls (4 Dec)",
-      "url": "https://cryptobriefing.com/gold-drops-over-2-as-strong-dollar-impacts-demand-ahead-of-us-payrolls/"
+      "name": "FXBrokerTrust: spot gold slips towards 3,640 ahead of US nonfarm payrolls (4 Dec)",
+      "url": "https://www.fxbrokertrust.com/insights/spot-gold-slips-towards-3640-ahead-of-us-nonfarm-payrolls"
     },
     {
-      "name": "Business Recorder (Reuters): gold eases as dollar firms ahead of US payrolls data (4 Dec)",
-      "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
+      "name": "RTTNews: gold slumps as dollar rallies ahead of US jobs report (4 Dec)",
+      "url": "https://www.rttnews.com/3720522/gold-slumps-as-dollar-rallies-ahead-of-us-jobs-report.aspx"
     },
     {
-      "name": "Mitrade: gold tops 3,765 on weak services hiring, levels and NFP consensus (4 Dec)",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
+      "name": "FXNX: NFP and gold page, live XAUUSD chart snapshot 3,633 at 13:15 UTC",
+      "url": "https://fxnx.com/en/blog/nfp-november-2026-results-payrolls-wages-how-gold-moved"
     },
     {
       "name": "FXBrokerTrust: gold slips as dollar hits 21-month high (2 Dec, for the 3,576 low)",
