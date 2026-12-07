@@ -1,163 +1,168 @@
 {
-  "updated": "2026-12-04T21:35:00Z",
-  "asof": "2026-12-04T17:27:00Z",
-  "price": 3753,
+  "updated": "2026-12-07T01:40:00Z",
+  "asof": "2026-12-07T01:26:00Z",
+  "price": 3788,
   "bias": {
     "direction": "neutral",
-    "label": "Neutral: firmer above 3,742, capped by 3,765"
+    "label": "Neutral: range 3,763-3,800 before the Fed"
   },
-  "event": "Market closes for the weekend tonight (around midnight SAST, UNVERIFIED). Next: Fed decision Wed 9 Dec at 21:00 SAST, then US CPI Thu 10 Dec (time UNVERIFIED, usually 15:30 SAST).",
+  "event": "Fed decision Wed 9 Dec at 21:00 SAST (time UNVERIFIED), with Chair Warsh's press conference and new rate forecasts. Before it: US 10-year bond auction Tue 8 Dec (time UNVERIFIED). After it: US CPI Thu 10 Dec (time UNVERIFIED, usually 15:30 SAST).",
   "bullets": [
     {
-      "title": "Jobs fell",
-      "text": "US payrolls fell by 6,000 in November against about 90k expected, and October was revised to +144k (Reuters via Rallies)."
+      "title": "Strong Friday close",
+      "text": "Gold closed Friday about 3,794.6, up 1.65%, after dipping to 3,630.55 before the weak jobs data (FXBrokerTrust)."
     },
     {
-      "title": "Full recovery",
-      "text": "Gold dropped to about 3,630 before the data, then climbed to about 3,753 by about 19:27 SAST (FXStreet via TMGM; time UNVERIFIED)."
+      "title": "Flat Monday open",
+      "text": "Gold was flat at about 3,788 at about 03:26 SAST, while Trading Economics showed about 3,774 (its time UNVERIFIED)."
     },
     {
-      "title": "Thursday high above",
-      "text": "Thursday's high was 3,764.79 and its US close about 3,732.70, so gold is back in Thursday's range, not above it (Mitrade)."
+      "title": "Fed hike priced",
+      "text": "Markets fully price a 25 bp hike on Wednesday and about 89 bp of tightening by July (Reuters via FMT)."
     },
     {
-      "title": "Dollar and yields eased",
-      "text": "The dollar index was about 104.81 and the 10-year yield fell 9 bp to about 5% after the data (FXStreet via TMGM)."
+      "title": "Yields near 5%",
+      "text": "The US 10-year yield was about 5.02% after falling 5 bp on Friday, which keeps a lid on gold (Reuters via FMT)."
     },
     {
-      "title": "Fed hike still priced",
-      "text": "A 25 bp hike on 9 Dec is still fully or nearly fully priced, but 2027 bets fell to two more hikes from three (Reuters via Rallies)."
+      "title": "Dollar still firm",
+      "text": "The dollar index closed Friday about 104.91, near its 21-month high of 105.31, and gained 0.9% last week (FXBrokerTrust, Reuters via FMT)."
     },
     {
-      "title": "Weekly gain",
-      "text": "Gold was on track for a second weekly gain of about 2% (Reuters via Rallies)."
+      "title": "Heavy week ahead",
+      "text": "A bond auction Tuesday, the Fed Wednesday and CPI Thursday can each move gold sharply."
     },
     {
-      "title": "Weekend gap risk",
-      "text": "The market shuts tonight before a Fed week, so Monday can open with a gap."
+      "title": "3,800 is the line",
+      "text": "Analysts watch 3,800 for a breakout and 3,763 for a breakdown, and warn of false breaks in thin December trade (Dominion Markets)."
     }
   ],
   "levels": [
     {
-      "price": "3,800",
+      "price": "3,910-3,930",
       "type": "resistance",
-      "note": "Round number; FXStreet says a break opens 3,870"
+      "note": "Kitco's target if gold holds above 3,800"
     },
     {
-      "price": "3,760-3,785",
+      "price": "3,850-3,870",
       "type": "resistance",
-      "note": "Thursday high 3,764.79 and Mitrade's first resistance zone"
+      "note": "Dominion target 3,850 and RoboForex's old support 3,870.39"
     },
     {
-      "price": "~3,753",
+      "price": "3,825",
+      "type": "resistance",
+      "note": "Dominion's first upside target"
+    },
+    {
+      "price": "3,795-3,800",
+      "type": "resistance",
+      "note": "Friday high 3,795.52, Friday close 3,794.6 and round 3,800"
+    },
+    {
+      "price": "~3,788",
       "type": "now",
-      "note": "FXStreet quote around 19:27 SAST; no later price confirmed (UNVERIFIED now)"
+      "note": "Reuters quote about 03:26 SAST; Trading Economics shows ~3,774 (UNVERIFIED)"
     },
     {
-      "price": "3,742",
+      "price": "3,763-3,765",
       "type": "support",
-      "note": "Kitco's old resistance, now just below price"
+      "note": "Dominion's sell trigger and Thursday's high 3,764.79"
     },
     {
-      "price": "3,729-3,733",
+      "price": "3,730-3,733",
       "type": "support",
-      "note": "Thursday's US close 3,732.70 and the 16:34 SAST quote 3,728.51"
+      "note": "Dominion target 3,730 and Thursday's close 3,732.70"
     },
     {
-      "price": "3,714",
+      "price": "3,700",
       "type": "support",
-      "note": "FXEmpire daily pivot 3,714.79"
+      "note": "Round number and Dominion's second downside target"
     },
     {
-      "price": "3,700-3,704",
+      "price": "3,650",
       "type": "support",
-      "note": "Round 3,700 and Kitco's 3,704"
-    },
-    {
-      "price": "3,679-3,694",
-      "type": "support",
-      "note": "Mitrade's first support zone"
+      "note": "Kitco support; below it opens 3,635 and 3,589"
     },
     {
       "price": "3,630",
       "type": "support",
-      "note": "Friday's low before the jobs data"
+      "note": "Friday's low 3,630.55 before the jobs data"
     }
   ],
   "buy": {
-    "title": "Buy plan: hold at 3,729-3,742 on Monday (range trade, no clear trend)",
-    "entry": 3735,
-    "stop": 3712,
-    "target": 3785,
+    "title": "Buy plan: break and hold above 3,800 (range breakout, not a clear trend yet)",
+    "entry": 3805,
+    "stop": 3782,
+    "target": 3850,
     "keys": [
-      { "label": "Buy zone", "value": "3,729-3,742, only after a clear hold" },
-      { "label": "Stop", "value": "Below 3,712" },
-      { "label": "Targets", "value": "3,765, then 3,785" },
-      { "label": "Cancelled if", "value": "1H candle closes below 3,714" }
+      { "label": "Buy zone", "value": "3,800-3,808, after a break and retest" },
+      { "label": "Stop", "value": "Below 3,782" },
+      { "label": "Targets", "value": "3,825, then 3,850" },
+      { "label": "Cancelled if", "value": "1H candle closes back under 3,780" }
     ],
     "look": [
-      "Check the Monday open first. A big gap changes these levels.",
-      "Price dips into 3,729-3,742 and shows lower wicks on the 15M chart.",
-      "A 15M close back above 3,745 after the dip.",
-      "The dollar index staying under 105 and yields not bouncing.",
-      "Use half size before the Fed; take some profit at 3,765 and only then move the stop to entry."
+      "A 1H close above 3,800, then a dip that holds 3,800 on the 15M chart.",
+      "Lower wicks on the retest, not a straight drop back into the range.",
+      "The dollar index slipping under 104.9 and the 10-year yield staying under 5%.",
+      "Use half size before Wednesday's Fed decision.",
+      "Take some profit at 3,825 and only then move the stop to entry."
     ],
     "watch": [
-      "Do not open a trade tonight and hold it over the weekend.",
-      "A 1H close under 3,714 opens 3,700 and then 3,679. Step aside.",
-      "Fed talk, Hormuz or Middle East news can flip the move fast.",
+      "Buying the first spike over 3,800 with no retest. Thin December trade gives false breaks.",
+      "A strong 10-year auction on Tuesday can push yields up and gold down.",
+      "Close or cut the trade before the Fed at 21:00 SAST Wednesday unless the stop is already at entry.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,765-3,785 on Monday (range trade, no clear trend)",
-    "entry": 3768,
-    "stop": 3790,
-    "target": 3733,
+    "title": "Sell plan: break below 3,763 (goes against Friday's strong rally, so treat it as counter-move)",
+    "entry": 3760,
+    "stop": 3782,
+    "target": 3700,
     "keys": [
-      { "label": "Sell zone", "value": "Rejection at 3,765-3,785" },
-      { "label": "Stop", "value": "Above 3,790" },
-      { "label": "Targets", "value": "3,742, then 3,733" },
-      { "label": "Cancelled if", "value": "1H candle closes above 3,790" }
+      { "label": "Sell zone", "value": "3,755-3,763, after a break and failed retest" },
+      { "label": "Stop", "value": "Above 3,782" },
+      { "label": "Targets", "value": "3,733, then 3,700" },
+      { "label": "Cancelled if", "value": "1H candle closes back above 3,775" }
     ],
     "look": [
-      "Price pushes into 3,765-3,785 and leaves a clear 15M upper wick.",
-      "A 15M close back under 3,760 and a lower high.",
-      "The dollar index bouncing back above 105 or yields rising.",
+      "A 1H close below 3,763, then a bounce that fails under 3,765 on the 15M chart.",
+      "A clear 15M upper wick and a lower high on the retest.",
+      "The dollar index pushing back toward 105.3 or yields rising above 5.05%.",
       "Use half size before the Fed.",
-      "Take some profit at 3,742 and only then move the stop to entry."
+      "Take some profit at 3,733 and only then move the stop to entry."
     ],
     "watch": [
-      "Selling into a strong green candle with no wick. No rejection, no trade.",
-      "A 1H close above 3,790 puts 3,800 and higher in play. Do not fight it.",
-      "A gap up on Monday above 3,785 cancels this plan.",
+      "Friday's big rally shows buyers are strong. No clean break, no trade.",
+      "Selling into a strong green candle with no wick.",
+      "Soft Fed talk or weak data can flip gold up fast.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "FXStreet via TMGM: gold rallies as US payrolls shrink, Fed hawkish bets unchanged (4 Dec)",
-      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
+      "name": "Reuters via Free Malaysia Today: Asian shares edge down, gold flat at 3,788 (7 Dec)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/asian-shares-edge-down-with-wary-eye-on-nvidia"
     },
     {
-      "name": "Reuters via Rallies: gold heads for second weekly gain as weak US jobs data eases higher-rate worries (4 Dec)",
-      "url": "https://rallies.ai/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-b2559b1fa6604b04"
+      "name": "FXBrokerTrust: gold reverses on weak NFP as Fed meeting looms (7 Dec)",
+      "url": "https://www.fxbrokertrust.com/insights/gold-reverses-on-weak-nfp-as-fed-meeting-looms-this-week"
     },
     {
-      "name": "Mitrade: gold tops 3,765 on weak services hiring, with levels (4 Dec)",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
+      "name": "Kitco PM report: gold climbs toward 3,800 on weak US jobs data (4 Dec)",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
     },
     {
-      "name": "USAGOLD: daily precious metals report (4 Dec)",
-      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-4-2026/"
+      "name": "Dominion Markets: XAUUSD technical analysis for 7 Dec (6 Dec)",
+      "url": "https://www.dominionmarkets.com/marketanalysis/2026/12/06/xauusd-technical-analysis-7th-december-2026-1h-chart/"
     },
     {
-      "name": "FXEmpire: gold faces 3,800 resistance after US payrolls fall by 6,000 (4 Dec)",
-      "url": "https://www.fxempire.com/forecasts/article/gold-faces-3800-resistance-after-us-payrolls-fall-by-6000-1649809"
+      "name": "RoboForex: gold weekly forecast for 7-11 Dec (4 Dec)",
+      "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/"
     },
     {
-      "name": "Kitco: gold, silver after US payrolls unexpectedly decline, with levels (4 Dec)",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+      "name": "Trading Economics: gold price",
+      "url": "https://tradingeconomics.com/commodity/gold"
     }
   ]
 }
