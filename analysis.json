@@ -1,163 +1,168 @@
 {
-  "updated": "2026-12-07T05:35:00Z",
-  "asof": "2026-12-07T05:35:00Z",
-  "price": 3763,
+  "updated": "2026-12-07T09:45:00Z",
+  "asof": "2026-12-07T07:41:00Z",
+  "price": 3770,
   "bias": {
-    "direction": "down",
-    "label": "Leaning down below 3,790 before the Fed"
+    "direction": "neutral",
+    "label": "Neutral: range 3,742-3,800 before the Fed"
   },
-  "event": "Fed decision Wed 9 Dec at 21:00 SAST (time UNVERIFIED), with Chair Warsh's press conference. Before it: US 10-year bond auction Tue 8 Dec (time UNVERIFIED). After it: US CPI Thu 10 Dec (time UNVERIFIED, usually 15:30 SAST).",
+  "event": "Fed decision Wed 9 Dec at 21:00 SAST, press conference 21:30 SAST. Then US CPI Thu 10 Dec at 15:30 SAST.",
   "bullets": [
     {
-      "title": "Monday pullback",
-      "text": "Gold fell about 0.8% to 3,759.57 by about 03:50 SAST after touching its highest level since 18 November (Reuters via Business Recorder)."
+      "title": "Spike then fade",
+      "text": "Spot gold jumped to about 3,822 early Monday, its highest since 18 Nov, then gave it all back to about 3,770 (TradingKey, Reuters via ANC)."
     },
     {
-      "title": "Price now",
-      "text": "Trading Economics showed about 3,763 this morning, down about 0.9% on the day (exact time UNVERIFIED)."
+      "title": "Strong last week",
+      "text": "Gold gained about 3.8% last week, its second weekly rise, after US payrolls fell by 6,000 against 90k expected (TradingKey)."
     },
     {
-      "title": "Fed hike priced",
-      "text": "CME FedWatch shows a 95% market-implied chance of a 25 bp hike on Wednesday, and traders now expect two more hikes in 2027 instead of three (Reuters via Business Recorder)."
+      "title": "Dollar firm",
+      "text": "The dollar index is near 105, close to its highest of the year, which is weighing on gold today (Saxo, Crypto Briefing)."
     },
     {
-      "title": "Dollar near highs",
-      "text": "The dollar held near its highest level of the year, which weighs on gold (IUX, citing Monday trade)."
+      "title": "Hike fully priced",
+      "text": "Markets price about a 95% chance of a 25 bp Fed hike on Wednesday, but only two more hikes in 2027, down from three (Saxo, ANC)."
     },
     {
       "title": "Yields near 5%",
-      "text": "The US 10-year yield is back near 5.00% while the 2-year is below 4.80% (Mitrade)."
+      "text": "The 10-year yield ended Friday near 5.01% and the 2-year near 4.80% after the jobs data (Saxo)."
     },
     {
-      "title": "Weak jobs cushion",
-      "text": "November payrolls fell by 6,000 with 78,000 in downward revisions, which limits how hawkish the Fed can sound (Mitrade, FinScans)."
+      "title": "Citi cautious",
+      "text": "Citi cut its 0-3 month gold target to 3,700, so not every bank expects the bounce to last (TradingKey)."
     },
     {
-      "title": "Heavy week ahead",
-      "text": "A bond auction Tuesday, the Fed Wednesday and CPI Thursday can each move gold sharply."
+      "title": "Two-way risk",
+      "text": "The Fed, CPI and any Ukraine or Iran news this week can move gold sharply in either direction."
     }
   ],
   "levels": [
     {
-      "price": "3,860-3,890",
+      "price": "3,900",
       "type": "resistance",
-      "note": "Mitrade's second resistance zone"
+      "note": "TradingKey: next target if 3,825 breaks"
     },
     {
-      "price": "3,795-3,811",
+      "price": "3,822-3,825",
       "type": "resistance",
-      "note": "Friday high 3,795.52, round 3,800 and top of Mitrade's 3,786-3,811 zone"
+      "note": "Monday's spike high and TradingKey's breakout level"
     },
     {
-      "price": "3,784-3,788",
+      "price": "3,786-3,811",
       "type": "resistance",
-      "note": "Feb futures 3,784.50 and this morning's early quote of about 3,788"
+      "note": "Mitrade's first resistance zone, with round 3,800 inside it"
     },
     {
-      "price": "~3,763",
+      "price": "~3,770",
       "type": "now",
-      "note": "Trading Economics quote this morning (time UNVERIFIED)"
+      "note": "Swissquote quote around 09:41 SAST via ANC; no later price confirmed (UNVERIFIED now)"
     },
     {
       "price": "3,755-3,760",
       "type": "support",
-      "note": "Monday's Asia low area (3,755 FinScans, 3,759.57 Reuters)"
+      "note": "Early Asian quotes 3,755 (FinScans) and 3,759.57 (Crypto Briefing)"
     },
     {
-      "price": "3,725-3,733",
+      "price": "3,742",
       "type": "support",
-      "note": "FinScans support 3,725 and Thursday's close 3,732.70"
+      "note": "Old Kitco level from Friday"
     },
     {
-      "price": "3,679-3,700",
+      "price": "3,725",
       "type": "support",
-      "note": "Mitrade support 3,679-3,694 and round 3,700"
+      "note": "FinScans first support"
     },
     {
-      "price": "3,630-3,650",
+      "price": "3,710",
       "type": "support",
-      "note": "Friday's low 3,630.55 and Kitco support 3,650"
+      "note": "TradingKey near-term support"
     },
     {
-      "price": "3,565-3,582",
+      "price": "3,679-3,694",
       "type": "support",
-      "note": "Mitrade's second support zone"
+      "note": "Mitrade's first support zone"
+    },
+    {
+      "price": "3,600",
+      "type": "support",
+      "note": "TradingKey deeper support"
     }
   ],
   "buy": {
-    "title": "Buy plan: dip to 3,725-3,733 holds (counter-trend, against today's lean down)",
-    "entry": 3730,
-    "stop": 3712,
-    "target": 3786,
+    "title": "Buy plan: hold at 3,742-3,760 (range trade before the Fed)",
+    "entry": 3750,
+    "stop": 3722,
+    "target": 3805,
     "keys": [
-      { "label": "Buy zone", "value": "3,725-3,733, only if it holds" },
-      { "label": "Stop", "value": "Below 3,712" },
-      { "label": "Targets", "value": "3,760, then 3,786" },
-      { "label": "Cancelled if", "value": "1H candle closes under 3,720" }
+      { "label": "Buy zone", "value": "3,742-3,760, only after a clear hold" },
+      { "label": "Stop", "value": "Below 3,722" },
+      { "label": "Targets", "value": "3,786, then 3,805" },
+      { "label": "Cancelled if", "value": "1H candle closes below 3,725" }
     ],
     "look": [
-      "Price reaches 3,725-3,733 and a 15M candle shows a clear lower wick.",
-      "A 15M higher low after the touch before you enter.",
-      "The dollar easing off its highs or yields slipping under 5%.",
-      "Use half size because this is counter-trend and the Fed is Wednesday.",
-      "Take some profit at 3,760 and only then move the stop to entry."
+      "Price dips into 3,742-3,760 and shows lower wicks on the 15M chart.",
+      "A 15M close back above 3,765 after the dip.",
+      "The dollar index slipping back under 105.",
+      "Use half size this week because of the Fed and CPI.",
+      "Take some profit at 3,786 and only then move the stop to entry."
     ],
     "watch": [
-      "Catching a falling knife. No wick and no higher low, no trade.",
-      "A strong 10-year auction on Tuesday can push yields up and gold down.",
-      "Close or cut the trade before the Fed at 21:00 SAST Wednesday unless the stop is already at entry.",
+      "Do not hold a full-size trade into the Fed on Wednesday at 21:00 SAST.",
+      "A 1H close under 3,725 opens 3,710 and then 3,679. Step aside.",
+      "A stronger dollar or hawkish Fed talk can push gold down fast.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: break below 3,755 (with the lean down)",
-    "entry": 3752,
-    "stop": 3772,
-    "target": 3700,
+    "title": "Sell plan: rejection at 3,800-3,822 (range trade before the Fed)",
+    "entry": 3805,
+    "stop": 3830,
+    "target": 3755,
     "keys": [
-      { "label": "Sell zone", "value": "3,748-3,755, after a break and failed retest" },
-      { "label": "Stop", "value": "Above 3,772" },
-      { "label": "Targets", "value": "3,733, then 3,700" },
-      { "label": "Cancelled if", "value": "1H candle closes back above 3,770" }
+      { "label": "Sell zone", "value": "Rejection at 3,800-3,822" },
+      { "label": "Stop", "value": "Above 3,830" },
+      { "label": "Targets", "value": "3,770, then 3,755" },
+      { "label": "Cancelled if", "value": "1H candle closes above 3,825" }
     ],
     "look": [
-      "A 1H close below 3,755, then a bounce that fails under 3,760 on the 15M chart.",
-      "A clear 15M upper wick and a lower high on the retest.",
-      "The dollar staying near its yearly high and the 10-year yield at or above 5%.",
-      "Use half size before the Fed.",
-      "Take some profit at 3,733 and only then move the stop to entry."
+      "Price pushes back into 3,800-3,822 and leaves a clear 15M upper wick.",
+      "A 15M close back under 3,795 and a lower high.",
+      "The dollar index holding near or above 105.",
+      "Use half size this week because of the Fed and CPI.",
+      "Take some profit at 3,770 and only then move the stop to entry."
     ],
     "watch": [
-      "3,725-3,733 is support right below. Expect a bounce there and take profit.",
-      "Selling into a strong green candle with no wick.",
-      "Weak data or soft Fed talk can flip gold up fast.",
+      "Selling into a strong green candle with no wick. No rejection, no trade.",
+      "A 1H close above 3,825 puts 3,900 in play. Do not fight it.",
+      "Last week's trend was up, so shorts can get squeezed on any soft US news.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "Reuters via Business Recorder: gold retreats from over two-week high, Fed in focus (7 Dec)",
-      "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+      "name": "TradingKey: gold retreats after briefly topping 3,800 (7 Dec)",
+      "url": "https://www.tradingkey.com/analysis/commodities/metal/262336900-gold-retreats-briefly-topping-3800-soft-payrolls-fail-dent-fed-hike-bets-tradingkey"
     },
     {
-      "name": "Trading Economics: gold price (7 Dec)",
-      "url": "https://tradingeconomics.com/commodity/gold"
+      "name": "ANC Stock Investments (Reuters quote): gold pulls back before Fed hike (7 Dec)",
+      "url": "https://ancstockinvestments.com/blog/2026/12/07/gold-pulls-back-before-fed-hike/"
+    },
+    {
+      "name": "Saxo: Morning Brew (7 Dec)",
+      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026"
     },
     {
       "name": "Mitrade: gold nears 3,800 on weak jobs, Fed test (7 Dec)",
       "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test"
     },
     {
-      "name": "FinScans: gold slips to 3,755 as markets price in a 25 bp hike (7 Dec)",
+      "name": "FinScans: gold slips to 3,755 as markets price in 25 bp Fed hike (7 Dec)",
       "url": "https://finscans.com/news/2026/12/07/gold-slips-to-3755-as-markets-price-in-25-bps-fed-hike-for"
     },
     {
-      "name": "IUX: gold falls as dollar rises before the Fed (7 Dec)",
-      "url": "https://www.iux24.com/news/gold-prices-decline-as-strong-dollar-weighs-on-market-ahead-of-federal-reserve-meeting-20261207/"
-    },
-    {
-      "name": "Kitco PM report: gold climbs toward 3,800 on weak US jobs data (4 Dec)",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+      "name": "Crypto Briefing: gold falls as strong dollar shifts focus to Fed (7 Dec)",
+      "url": "https://cryptobriefing.com/gold-prices-fall-as-strong-dollar-shifts-focus-to-fed-meeting"
     }
   ]
 }
