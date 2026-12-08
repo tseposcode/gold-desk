@@ -1,58 +1,63 @@
 {
-  "updated": "2026-12-08T01:40:00Z",
-  "asof": "2026-12-08T00:00:00Z",
-  "price": 3793,
+  "updated": "2026-12-08T05:40:00Z",
+  "asof": "2026-12-08T04:03:00Z",
+  "price": 3780,
   "bias": {
     "direction": "neutral",
-    "label": "Neutral, boxed between 3,780 and 3,823 before the Fed"
+    "label": "Neutral, boxed between 3,755 and 3,823 before the Fed"
   },
   "event": "Fed meeting starts today. Decision Wed 9 Dec at 21:00 SAST, press conference 21:30 SAST. Then US CPI Thu 10 Dec at 15:30 SAST.",
   "bullets": [
     {
-      "title": "Asia bounce",
-      "text": "Gold traded near 3,793 in early Asian trade on Tuesday, up from Monday's close and just under 3,800 (FXBrokerTrust)."
+      "title": "Capped at 3,800",
+      "text": "Spot gold touched 3,800 overnight, then slipped back to about 3,780 by 06:03 SAST (Goodreturns)."
     },
     {
-      "title": "Monday recap",
-      "text": "Gold hit 3,823, the highest since 18 Nov, then fell to about 3,753 and closed near 3,781, though Business Recorder lists the close as 3,768, so the exact close is UNVERIFIED."
-    },
-    {
-      "title": "Dollar eased",
-      "text": "The dollar index slipped about 0.3% to near 104.65, which gives gold a little room (Business Recorder, FXBrokerTrust)."
+      "title": "Fib pivot",
+      "text": "Gold is holding just above the 3,784-3,787 50% retracement, with resistance near 3,824 (FinScans)."
     },
     {
       "title": "Hike priced in",
-      "text": "Futures price about a 95% chance of a 25 bp Fed hike on Wednesday and about 65% for another hike in January (CME FedWatch via Business Recorder)."
+      "text": "Markets fully price a 25 bp Fed hike on Wednesday, with a 50 bp move not ruled out and about a 65% chance of another hike in January (FinScans, BusinessToday)."
     },
     {
-      "title": "Risk-off stocks",
-      "text": "US stocks fell on Monday with the Nasdaq down about 1.5% and the VIX near 24, which adds some safe-haven demand (FXBrokerTrust)."
+      "title": "Weak jobs",
+      "text": "Friday's surprise loss of 6,000 US jobs made traders scale back hikes for 2027, which helps gold (Goodreturns, FinScans)."
+    },
+    {
+      "title": "Dollar mixed",
+      "text": "The dollar is below 105 but Middle East tanker tensions are giving it some safe-haven support, which caps gold; exact DXY is UNVERIFIED (Goodreturns, FinScans)."
     },
     {
       "title": "Steady buyers",
-      "text": "China's central bank bought gold for a 25th straight month, which supports dips (Trading Economics)."
+      "text": "China's central bank bought about 19.9 tonnes in November, its 25th straight month of buying (BusinessToday)."
     }
   ],
   "levels": [
     {
-      "price": "3,823",
+      "price": "3,870-3,900",
       "type": "resistance",
-      "note": "Monday's high, the highest since 18 Nov, rejected with a long wick (Business Recorder, FXBrokerTrust)"
+      "note": "Next resistance zone, and the target on a softer Fed (BusinessToday, CNBC TV18)"
+    },
+    {
+      "price": "3,823-3,824",
+      "type": "resistance",
+      "note": "Monday's high and FinScans resistance"
     },
     {
       "price": "3,800",
       "type": "resistance",
-      "note": "Round number that capped the Asia bounce so far (FXBrokerTrust)"
+      "note": "Round number, touched overnight and rejected (Goodreturns)"
     },
     {
-      "price": "~3,793",
+      "price": "3,784-3,787",
+      "type": "resistance",
+      "note": "50% retracement pivot, price sitting just under it (FinScans)"
+    },
+    {
+      "price": "~3,780",
       "type": "now",
-      "note": "Early Asian trade on Tue 8 Dec, about 02:00 SAST. Exact time UNVERIFIED (FXBrokerTrust)"
-    },
-    {
-      "price": "3,778-3,781",
-      "type": "support",
-      "note": "Monday's close area and Trading Economics quote"
+      "note": "Spot at about 06:03 SAST, Tue 8 Dec (Goodreturns)"
     },
     {
       "price": "3,753-3,756",
@@ -60,24 +65,24 @@
       "note": "Monday's low area (Business Recorder, 7 Dec)"
     },
     {
-      "price": "3,727",
+      "price": "3,725-3,727",
       "type": "support",
-      "note": "20-day average and Kitco first support (FinScans, Kitco, 7 Dec)"
+      "note": "20-day average (FinScans, Kitco)"
     },
     {
       "price": "3,703-3,705",
       "type": "support",
-      "note": "Kitco second support and MQL5 1H support (7 Dec)"
+      "note": "Kitco second support (7 Dec)"
     },
     {
-      "price": "3,682",
+      "price": "3,650",
       "type": "support",
-      "note": "A break below targets 3,629 (FXLeaders via World Today Journal, 7 Dec)"
+      "note": "Target if the Fed sounds firmer (CNBC TV18)"
     },
     {
-      "price": "3,629",
+      "price": "3,608-3,620",
       "type": "support",
-      "note": "Next downside target (FXLeaders via World Today Journal, 7 Dec)"
+      "note": "Deeper support (FinScans, BusinessToday)"
     }
   ],
   "buy": {
@@ -88,7 +93,7 @@
     "keys": [
       {
         "label": "Buy zone",
-        "value": "3,778-3,785, only after a clear hold"
+        "value": "3,775-3,785, only after a clear hold"
       },
       {
         "label": "Stop",
@@ -104,28 +109,28 @@
       }
     ],
     "look": [
-      "Price dips into 3,778-3,785 and leaves lower wicks on the 15M chart.",
-      "A 15M close back above 3,790 after the dip.",
-      "The dollar index staying under 104.7.",
+      "Price holds 3,775-3,785 and leaves lower wicks on the 15M chart.",
+      "A 15M close back above 3,790, back over the 3,787 pivot.",
+      "The dollar staying under 105.",
       "Use half size this week because of the Fed and CPI.",
       "Take some profit at 3,800 and only then move the stop to entry."
     ],
     "watch": [
-      "The bias is neutral and 3,800-3,823 sold off hard on Monday. If 3,778 breaks, 3,755 is next. Step aside.",
-      "Do not hold a full-size trade into the Fed on Wednesday at 21:00 SAST.",
-      "Higher yields or a dollar push back to 105 can drop gold fast.",
+      "The bias is neutral and 3,800 was rejected overnight. If 3,767 breaks, 3,755 is next. Step aside.",
+      "Do not hold a full-size trade into the Fed on Wednesday at 21:00 SAST. A 50 bp hike talk can drop gold fast.",
+      "Tanker or Middle East headlines that lift the dollar can push gold lower.",
       "Moving your stop lower, trading hungry, or taking more than two trades in the same hour. Stick to your rules."
     ]
   },
   "sell": {
-    "title": "Sell plan: rejection at 3,815-3,823 (no clear trend, small size)",
+    "title": "Sell plan: rejection at 3,815-3,824 (no clear trend, small size)",
     "entry": 3815,
     "stop": 3832,
     "target": 3780,
     "keys": [
       {
         "label": "Sell zone",
-        "value": "Rejection at 3,810-3,823"
+        "value": "Rejection at 3,810-3,824"
       },
       {
         "label": "Stop",
@@ -141,47 +146,47 @@
       }
     ],
     "look": [
-      "Price pushes into 3,810-3,823 and leaves a clear 15M upper wick.",
+      "Price pushes into 3,810-3,824 and leaves a clear 15M upper wick.",
       "A 15M close back under 3,805 and a lower high.",
-      "The dollar index holding near 104.6 or higher.",
+      "The dollar holding firm near 105.",
       "Use half size this week because of the Fed and CPI.",
       "Take some profit at 3,800 and only then move the stop to entry."
     ],
     "watch": [
       "Selling into a strong green candle with no wick. No rejection, no trade.",
-      "A 1H close above 3,825 means a new two-week high. Do not fight it.",
-      "Stock-market panic, Iran or tanker headlines, or a softer dollar can squeeze shorts quickly.",
+      "A 1H close above 3,825 opens 3,870-3,900. Do not fight it.",
+      "Weak US data, Trump rate-cut talk, or a softer dollar can squeeze shorts quickly.",
       "Re-entering again and again after being stopped out. One attempt, then step away."
     ]
   },
   "sources": [
     {
-      "name": "FXBrokerTrust: Dec 8 market wrap, gold eases off two-week high (8 Dec)",
-      "url": "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+      "name": "Goodreturns: gold, silver rates live, 8 Dec 2026",
+      "url": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
+    },
+    {
+      "name": "BusinessToday: gold hits three-week high ahead of Fed (8 Dec)",
+      "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-today-gold-hits-three-week-high-ahead-of-us-fed-decision-silver-jumps-nearly-2-571782-2026-12-08"
+    },
+    {
+      "name": "FinScans: gold stalls below 3,800 (8 Dec)",
+      "url": "https://finscans.com/news/2026/12/08/gold-stalls-below-3800-as-markets-await-fed-decision-on"
+    },
+    {
+      "name": "FinScans: gold slips from three-week high (8 Dec)",
+      "url": "https://finscans.com/news/2026/12/08/gold-slips-from-three-week-high-as-markets-price-in-25bp"
+    },
+    {
+      "name": "FinScans: gold slips to 3,780 (8 Dec)",
+      "url": "https://finscans.com/news/2026/12/08/gold-slips-to-3780-as-markets-price-in-25-bps-fed-rate-hike"
+    },
+    {
+      "name": "CNBC TV18 via TradingView (8 Dec)",
+      "url": "https://www.tradingview.com/news/cnbctv:bdc866c41094b:0/"
     },
     {
       "name": "Business Recorder: gold retreats from 2-week high (8 Dec)",
       "url": "https://www.brecorder.com/news/40452552/gold-retreats-from-2-week-high"
-    },
-    {
-      "name": "Business Recorder: dollar eases before likely Fed rate hike (8 Dec)",
-      "url": "https://www.brecorder.com/news/40452551/dollar-eases-before-likely-fed-rate-hike"
-    },
-    {
-      "name": "Trading Economics: gold live price and news (8 Dec)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
-      "name": "The Open Press: gold price today, 8 December 2026",
-      "url": "https://theopenpress.in/article/gold-price-today-8-december-2026-mcx-analysis"
-    },
-    {
-      "name": "World Today Journal: gold retreats from two-week high (7 Dec)",
-      "url": "https://world-today-journal.com/gold-retreats-over-1-percent-from-two-week-highs-ahead-of-fed-decision/"
-    },
-    {
-      "name": "FinScans: gold stalls at 3,769 (7 Dec)",
-      "url": "https://finscans.com/news/2026/12/07/gold-stalls-at-3769-as-markets-await-fed-decision-and"
     },
     {
       "name": "Kitco: gold and silver buckle under rising yields (7 Dec)",
